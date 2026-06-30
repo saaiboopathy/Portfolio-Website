@@ -1,0 +1,7 @@
+# Asset Manifest
+# Replace these files with your actual content in the corresponding directories.
+
+assets/images/profile/portrait.webp     - (Hero Section Portrait Image - 600x800)
+assets/images/portfolio/culture.webp    - (Portfolio Section Event/Culture Image - 800x800)
+assets/images/profile/coach.webp        - (Interactive Coach Avatar PNG/WEBP with transparency)
+favicon.ico                             - (Website Favicon)
