@@ -38,6 +38,7 @@ function setupCarousel(trackId, dotsClass, slideClass, autoplayTime = 0) {
     const count = slides.length;
     let index = 0;
     let timer = null;
+    let isHovered = false; // Track hover state globally for this instance
 
     function setSlide(i) {
         index = (i + count) % count;
@@ -48,12 +49,16 @@ function setupCarousel(trackId, dotsClass, slideClass, autoplayTime = 0) {
     }
 
     function stopAutoplay() {
-        if (timer) { window.clearInterval(timer); timer = null; }
+        if (timer) { 
+            window.clearInterval(timer); 
+            timer = null; 
+        }
     }
 
     function startAutoplay() {
         stopAutoplay();
-        if (autoplayTime > 0) {
+        // Only slide forward if autoplay is active AND user isn't hovering
+        if (autoplayTime > 0 && !isHovered) {
             timer = window.setInterval(() => setSlide(index + 1), autoplayTime);
         }
     }
@@ -67,21 +72,29 @@ function setupCarousel(trackId, dotsClass, slideClass, autoplayTime = 0) {
 
     // Pause on hover if autoplay is set
     if (autoplayTime > 0) {
-        // Find nearest section or relative parent to attach hover listeners safely
-        const container = track.closest('.relative');
+        // Targets the nearest carousel container section safely
+        const container = track.closest('.relative') || track.parentElement;
         if (container) {
-            container.addEventListener('mouseenter', stopAutoplay);
-            container.addEventListener('mouseleave', startAutoplay);
+            container.addEventListener('mouseenter', () => {
+                isHovered = true;
+                stopAutoplay();
+            });
+            container.addEventListener('mouseleave', () => {
+                isHovered = false;
+                startAutoplay();
+            });
         }
         startAutoplay();
     }
     setSlide(0);
 }
 
-// Initialize Carousels
+// Initialize Carousels with safe readability delays
+// Hero Carousel: 8 seconds per slide
 setupCarousel('hero-track', 'hero-dot', 'hero-slide', 8000); 
-// 6000ms (6s) auto-slide for Portfolio
-setupCarousel('portfolio-track', 'portfolio-dot', 'portfolio-slide', 6000); 
+
+// Portfolio Carousel: 7 seconds per slide (increased from 6s for better reading time)
+setupCarousel('portfolio-track', 'portfolio-dot', 'portfolio-slide', 7000);
 
 // Robust Accordion Logic
 document.querySelectorAll('.accordion-btn').forEach(btn => {
