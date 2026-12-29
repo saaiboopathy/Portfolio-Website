@@ -1,0 +1,33 @@
+:root {
+  --bg: #f7f9f9;
+  --fg: #122a36;
+  --mu: #516873;
+  --soft: #e1ebe9;
+  --line: #c9dbd8;
+  --acc: #0c6a47;
+}
+.night {
+  --bg: #08141a;
+  --fg: #f7f9f9;
+  --mu: #a9bec6;
+  --soft: #182d37;
+  --line: #2e4550;
+  --acc: #46e08f;
+}
+:root {
+  --w: 1120px;
+  --g: 14px;
+}
+@media (min-width: 761px) {
+  :root {
+    --g: 28px;
+  }
+}
+.night {
+  --mu: #bccdd4;
+  --bg: #03090d;
+}
+:root:not(.night) {
+  --mu: #435a65;
+  --acc: #0a5c3e;
+}

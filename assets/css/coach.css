@@ -1,0 +1,102 @@
+.coach {
+  position: fixed;
+  z-index: 10;
+  right: 20px;
+  bottom: 8px;
+  width: 120px;
+}
+.gaffer {
+  position: relative;
+  display: block;
+  width: 100%;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  transform-origin: bottom;
+  animation: br 4s ease-in-out infinite;
+}
+.gaffer img {
+  display: block;
+  width: 100%;
+}
+@keyframes br {
+  50% {
+    transform: scale(0.99, 1.012);
+  }
+}
+@keyframes sq {
+  40% {
+    transform: scale(1.04, 0.93);
+  }
+  70% {
+    transform: scale(0.98, 1.05);
+  }
+}
+.tip,
+.note {
+  font-family: Poppins, sans-serif;
+  background: #f7f9f9;
+  color: #122a36;
+  box-shadow: 0 14px 34px #0006;
+}
+.tip {
+  position: absolute;
+  right: 60%;
+  bottom: 100%;
+  white-space: nowrap;
+  font-size: 13px;
+  border-radius: 12px 12px 2px 12px;
+  padding: 7px 13px;
+  opacity: 0;
+  transition: opacity 0.25s;
+  pointer-events: none;
+}
+.gaffer:hover .tip,
+.gaffer:focus-visible .tip,
+.tip.hello {
+  opacity: 1;
+}
+.talk .tip {
+  opacity: 0 !important;
+}
+.note {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 12px);
+  width: min(310px, calc(100vw - 32px));
+  border-radius: 18px 18px 4px 18px;
+  padding: 18px 40px 14px 18px;
+  font-size: 14px;
+  line-height: 1.55;
+  border-left: 4px solid #46e08f;
+  animation: vi 0.25s both;
+}
+.note small {
+  display: block;
+  margin-top: 8px;
+  color: #0c6a47;
+  font-weight: 500;
+  font-size: 11px;
+}
+.x {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+@media (max-width: 760px) {
+  .coach {
+    width: 62px;
+    right: 8px;
+    bottom: 8px;
+  }
+}
+.note p {
+  margin: 0;
+}

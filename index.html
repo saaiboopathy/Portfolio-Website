@@ -1,1346 +1,936 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saaiboopathy | Digital Marketing Specialist</title>
-
-    <meta name="description"
-        content="Portfolio of Saaiboopathy P, a Full Funnel Digital Marketer specializing in GTM Strategy, SEO, ABM, and AI Workflows.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://username.github.io/repository-name/">
-
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://username.github.io/repository-name/">
-    <meta property="og:title" content="Saaiboopathy | Full Funnel Marketer">
-    <meta property="og:description"
-        content="Portfolio of Saaiboopathy P, a Full Funnel Digital Marketer specializing in GTM Strategy, SEO, ABM, and AI Workflows.">
-    <meta property="og:image" content="assets/images/profile/DP.jpg">
-
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://username.github.io/repository-name/">
-    <meta property="twitter:title" content="Saaiboopathy | Full Funnel Marketer">
-    <meta property="twitter:description"
-        content="Portfolio of Saaiboopathy P, a Full Funnel Digital Marketer specializing in GTM Strategy, SEO, ABM, and AI Workflows.">
-    <meta property="twitter:image" content="assets/images/profile/DP.jpg">
-
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap"
-        rel="stylesheet">
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-
-    <script src="https://cdn.tailwindcss.com"></script>
+<!doctype html>
+<html lang="en-GB" class="night">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Saai Boopathy | GTM Engineer in Bangalore</title>
+    <meta
+      name="description"
+      content="I build revenue systems that turn scattered data and outreach into qualified pipeline. GTM engineering, outbound, SEO and RevOps."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href="https://saaiboopathy.in/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://saaiboopathy.in/" />
+    <meta property="og:title" content="Saai Boopathy | GTM Engineer in Bangalore" />
+    <meta
+      property="og:description"
+      content="I build revenue systems that turn scattered data and outreach into qualified pipeline. GTM engineering, outbound, SEO and RevOps."
+    />
+    <meta property="og:image" content="https://saaiboopathy.in/assets/images/saai-boopathy.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=supreme@300,400,500&amp;display=swap" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
     <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        lime: {
-                            DEFAULT: '#d2ff00',
-                            off: '#b8de00',
-                        },
-                        dark: {
-                            900: '#0a0a0a',
-                            800: '#121212',
-                            700: '#1a1a1a',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Syne', 'sans-serif'],
-                        serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
-                    },
-                    animation: {
-                        'marquee': 'marquee 25s linear infinite',
-                        'gradient': 'gradientMove 15s ease infinite',
-                        'spin-slow': 'spin 30s linear infinite',
-                        'spin-reverse-slow': 'spin 40s linear infinite reverse',
-                    },
-                    keyframes: {
-                        marquee: {
-                            '0%': { transform: 'translateX(0%)' },
-                            '100%': { transform: 'translateX(-100%)' },
-                        },
-                        gradientMove: {
-                            '0%, 100%': { 'background-position': '0% 50%' },
-                            '50%': { 'background-position': '100% 50%' },
-                        }
-                    }
-                }
-            }
-        }
+      try {
+        if (localStorage.getItem("theme") === "light") document.documentElement.classList.remove("night");
+      } catch (e) {}
     </script>
-
-    <link rel="stylesheet" href="assets/css/style.css">
-
-    <script src="assets/js/script.js" defer></script>
-
-    <style>
-    /* Premium High-Noticeability Fluid Wave Animation */
-    @keyframes liquidWave {
-        0% { transform: scale(1) translate(0px, 0px) rotate(0deg); }
-        33% { transform: scale(1.25) translate(60px, -40px) rotate(90deg); }
-        66% { transform: scale(0.85) translate(-40px, 60px) rotate(180deg); }
-        100% { transform: scale(1) translate(0px, 0px) rotate(360deg); }
-    }
-
-    /* Dramatic Breathing Pulse Effect */
-    @keyframes dramaticPulse {
-        0%, 100% { opacity: 0.65; transform: scale(1); }
-        50% { opacity: 0.95; transform: scale(1.18); }
-    }
-</style>
-</head>
-
-<body class="antialiased selection:bg-lime selection:text-black">
-
-    <div class="noise-overlay"></div>
-
-    <nav class="fixed top-0 w-full z-50 mix-blend-difference px-6 py-6 md:px-12 flex justify-between items-center transition-all duration-300"
-        id="navbar">
-        <div class="font-display font-bold text-2xl uppercase tracking-tighter text-white">
-            Saai<span class="text-lime">.</span>
-        </div>
-        <div class="hidden md:flex space-x-8 items-center">
-            <a href="#expertise"
-                class="text-sm font-medium hover:text-lime transition-colors uppercase tracking-widest">Expertise</a>
-            <a href="#experience"
-                class="text-sm font-medium hover:text-lime transition-colors uppercase tracking-widest">Experience</a>
-            <a href="#portfolio-section"
-                class="text-sm font-medium hover:text-lime transition-colors uppercase tracking-widest">Portfolio</a>
-            <a href="#contact"
-                class="px-5 py-2.5 bg-lime text-black font-semibold rounded-full hover:bg-white transition-colors uppercase tracking-wider text-xs">Let's
-                Talk</a>
-        </div>
-        <button class="md:hidden text-white focus:outline-none">
-            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
-                </path>
-            </svg>
-        </button>
-    </nav>
-
-    <header class="relative min-h-[90vh] flex items-center pt-24 pb-16 overflow-hidden bg-[#030304]">
-        <!-- High-Definition Liquid Mesh Container -->
-        <div class="absolute inset-0 z-0 scale-110 blur-[60px] mix-blend-screen pointer-events-none" style="animation: dramaticPulse 7s ease-in-out infinite;">
-            
-            <!-- Wave Layer 1: High Density Lime Fluid Aura -->
-            <div class="absolute top-[-15%] left-[-10%] w-[80vw] h-[80vw] rounded-full bg-[radial-gradient(circle_at_center,_rgba(210,255,0,0.35)_0%,_rgba(210,255,0,0.12)_35%,_rgba(210,255,0,0.02)_60%,_transparent_100%)]" 
-                 style="animation: liquidWave 12s ease-in-out infinite; will-change: transform;"></div>
-            
-            <!-- Wave Layer 2: High Density Blue Fluid Aura -->
-            <div class="absolute bottom-[-15%] right-[-5%] w-[85vw] h-[85vw] rounded-full bg-[radial-gradient(circle_at_center,_rgba(0,110,255,0.40)_0%,_rgba(0,110,255,0.15)_40%,_rgba(0,110,255,0.02)_65%,_transparent_100%)]" 
-                 style="animation: liquidWave 15s ease-in-out infinite reverse; will-change: transform;"></div>
-                 
-            <!-- Wave Layer 3: Contrast Purple Core to break up the flat space -->
-            <div class="absolute top-[25%] right-[25%] w-[55vw] h-[55vw] rounded-full bg-[radial-gradient(circle_at_center,_rgba(147,51,234,0.25)_0%,_rgba(147,51,234,0.05)_45%,_transparent_100%)]" 
-                 style="animation: liquidWave 10s ease-in-out infinite 1s; will-change: transform;"></div>
-        </div>
-
-        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12">
-
-            <div id="hero-carousel" class="gsap-fade-up relative w-full overflow-hidden">
-                <div id="hero-track" class="slider-track flex w-full">
-
-                    <section
-                        class="hero-slide flex-none w-full flex flex-col-reverse lg:flex-row lg:items-center lg:justify-between gap-8 xl:gap-12">
-                        <div
-                            class="relative flex items-center justify-center w-full lg:flex-[0_0_38%] max-w-md mx-auto">
-                    
-                            <div
-                                class="absolute -bottom-10 -right-6 h-40 w-40 rounded-full border border-white/10 bg-white/5">
-                            </div>
-                            <div class="absolute inset-4 rounded-[2.5rem] border border-lime/20 animate-pulse"></div>
-                            <div
-                                class="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-dark-800 shadow-2xl shadow-black/60 z-10 w-full hover:border-lime/50 transition-colors duration-500">
-                                <img src="assets/images/profile/DP.jpg" alt="Portrait of Saaiboopathy"
-                                    fetchpriority="high"
-                                    class="h-[24rem] md:h-[32rem] w-full object-cover object-center">
-                            </div>
-                        </div>
-
-                        <div class="flex flex-col justify-center w-full lg:flex-1 lg:min-w-0">
-                            <div class="space-y-6">
-                                <div
-                                    class="inline-flex items-center gap-3 px-4 py-2 text-xs uppercase tracking-[0.3em] text-lime font-semibold border-b border-lime/30 pb-2">
-                                    About Saai
-                                </div>
-                                <div class="space-y-6">
-                                    <h2 class="hero-title font-display font-extrabold uppercase tracking-tighter">
-                                        Systems thinker <br>
-                                        <span class="text-outline block mt-2">with a marketer's heart.</span>
-                                    </h2>
-                                    <p class="text-gray-300 text-lg md:text-xl leading-relaxed max-w-2xl font-light">
-                                        I've never been interested in staying in one lane. Computer Science taught me
-                                        how systems work. Marketing taught me why people use them.
-                                        Somewhere between the two is where I've found my work. Today I spend most of my
-                                        time helping technical businesses communicate better, whether that's through
-                                        search, product messaging, sales enablement or the systems behind them.
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="grid gap-6 md:grid-cols-2 mt-10">
-                                <div class="border-l-2 border-lime/30 pl-6 py-2">
-                                    <p class="text-xs uppercase tracking-[0.25em] text-gray-500 mb-2 font-semibold">How
-                                        I work</p>
-                                    <p class="text-white text-base leading-relaxed">Structured, curious, and hands-on
-                                        across strategy and execution.</p>
-                                </div>
-                                <div class="border-l-2 border-white/10 pl-6 py-2">
-                                    <p class="text-xs uppercase tracking-[0.25em] text-gray-500 mb-2 font-semibold">What
-                                        I build</p>
-                                    <p class="text-white text-base leading-relaxed">Systems that move expertise into
-                                        qualified pipeline.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <section
-                        class="hero-slide flex-none w-full flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8 xl:gap-12">
-                        <div class="flex flex-col justify-center w-full lg:flex-1 lg:min-w-0">
-                            <p class="text-lime font-mono text-sm md:text-base uppercase tracking-[0.3em] mb-6">GTM &
-                                SEO Strategy | Sales Enablement</p>
-                            <h2 class="hero-subtitle font-display font-extrabold uppercase tracking-tighter">
-                                Full Funnel<br>
-                                <span class="text-outline block mt-2">Marketer.</span>
-                            </h2>
-                            <p class="text-gray-400 text-xl md:text-2xl leading-relaxed max-w-2xl font-light">
-                                Scaling pipelines, automating workflows, and closing enterprise deals. I bridge the gap
-                                between engineering-led products and B2B buyers.
-                            </p>
-
-                            <div class="mt-12 flex flex-wrap gap-5">
-                                <button
-                                    onclick="document.querySelector('.portfolio-dot[data-slide=\'3\']').click(); document.getElementById('portfolio-section').scrollIntoView({behavior: 'smooth'})"
-                                    class="px-8 py-4 bg-lime text-black font-display font-bold uppercase tracking-wider rounded-full hover:bg-white transition-all duration-300">
-                                    View Impact
-                                </button>
-                                <a href="#contact"
-                                    class="px-8 py-4 border border-white/20 text-white font-display font-bold uppercase tracking-wider rounded-full hover:border-lime hover:text-lime transition-all duration-300">
-                                    Contact Me
-                                </a>
-                            </div>
-                        </div>
-
-                        <div class="relative w-full lg:flex-[0_0_38%] max-w-lg mx-auto">
-                            <div
-                                class="absolute inset-0 opacity-30 bg-[radial-gradient(circle_at_center,_rgba(210,255,0,0.2),_transparent_60%)]">
-                            </div>
-                            <div class="relative grid gap-6 auto-rows-fr">
-                                <div
-                                    class="rounded-[2rem] border border-white/10 bg-dark-800/80 backdrop-blur-md p-8 shadow-2xl hover:border-lime/30 transition-colors duration-300">
-                                    <p class="text-xs uppercase tracking-[0.25em] text-lime mb-4 font-semibold">What I
-                                        work on</p>
-                                    <div class="space-y-5 text-gray-300">
-                                        <div class="flex items-start gap-4">
-                                            <span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
-                                            <span class="leading-snug">SEO systems that compound discovery over
-                                                time.</span>
-                                        </div>
-                                        <div class="flex items-start gap-4">
-                                            <span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
-                                            <span class="leading-snug">GTM programs that align marketing, sales and
-                                                product.</span>
-                                        </div>
-                                        <div class="flex items-start gap-4">
-                                            <span class="mt-1.5 h-1.5 w-1.5 rounded-full bg-white shrink-0"></span>
-                                            <span class="leading-snug">AI-assisted workflows that save time and sharpen
-                                                execution.</span>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div
-                                    class="rounded-[2rem] border border-white/10 bg-dark-800/80 backdrop-blur-md p-8 shadow-2xl hover:border-lime/30 transition-colors duration-300">
-                                    <p class="text-xs uppercase tracking-[0.25em] text-gray-500 mb-3 font-semibold">THIS
-                                        IS ME</p>
-                                    <p class="text-white text-lg leading-relaxed font-light italic">
-                                        "A marketer who can speak to engineers, build with systems, and still write for
-                                        humans."
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-                </div>
-
-                <div class="mt-16 flex justify-center items-center gap-3 w-full relative z-20">
-                    <button type="button" class="hero-dot slider-dot h-2 rounded-full bg-white/20 w-8" data-slide="0"
-                        aria-label="Show about slide" aria-current="true"></button>
-                    <button type="button" class="hero-dot slider-dot h-2 rounded-full bg-white/20 w-8" data-slide="1"
-                        aria-label="Show marketer slide" aria-current="false"></button>
-                </div>
-            </div>
-        </div>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Saai Boopathy",
+        "jobTitle": "GTM Engineer",
+        "url": "https://saaiboopathy.in/",
+        "image": "https://saaiboopathy.in/assets/images/saai-boopathy.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bangalore",
+          "addressCountry": "IN"
+        },
+        "sameAs": ["https://linkedin.com/in/saaiboopathy", "https://github.com/saaiboopathy"]
+      }
+    </script>
+    <script type="module" src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="/"><img src="/assets/images/saai-boopathy.jpg" alt="" />Saai Boopathy</a
+      ><button id="t" aria-label="Switch between light and dark">☼</button>
     </header>
-
-    <section class="py-6 border-y border-white/10 bg-dark-800 flex overflow-hidden motion-bg">
-        <div class="marquee-container">
-            <div class="animate-marquee flex items-center shrink-0">
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">SEO &
-                    Content</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">Account Based
-                    Marketing</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">Sales
-                    Enablement</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">AI
-                    Automation</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">CRM
-                    Optimization</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-            </div>
-            <div class="animate-marquee flex items-center shrink-0">
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">SEO &
-                    Content</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">Account Based
-                    Marketing</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">Sales
-                    Enablement</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">AI
-                    Automation</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-                <span class="text-3xl font-display font-bold uppercase tracking-widest mx-8 text-white/50">CRM
-                    Optimization</span><span class="text-lime text-2xl mx-8" aria-hidden="true">✦</span>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 md:py-40 px-6 md:px-12 bg-dark-900 relative motion-bg">
-        <div class="max-w-6xl mx-auto text-center">
-            <h2
-                class="font-display text-4xl md:text-6xl lg:text-7xl leading-tight font-bold uppercase tracking-tight gsap-fade-up">
-                Building systems that <br>
-                <span class="text-outline block mt-2">generate revenue.</span>
-            </h2>
-            <p class="mt-8 text-xl md:text-3xl text-gray-400 font-light max-w-4xl mx-auto leading-snug gsap-fade-up">
-                Whether it's growing organic visibility, enabling sales, or simplifying repetitive marketing work, these
-                projects show how different business challenges were approached and executed.
-            </p>
-        </div>
-    </section>
-
-    <section id="expertise" class="py-24 bg-dark-800 border-t border-white/5 motion-bg">
-        <div class="max-w-7xl mx-auto px-6 md:px-12">
-            <div class="text-center mb-16 gsap-fade-up">
-                <h2 class="font-display text-5xl md:text-7xl font-bold uppercase text-white mb-6">What I <span
-                        class="text-lime">Work On</span></h2>
-                <p class="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
-                    I enjoy working across the customer journey rather than staying in a single channel. Some projects
-                    lean more towards inbound, others towards outbound, but they're all connected by the same objective:
-                    helping the right people discover, understand and buy.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
-                <div
-                    class="bg-dark-700 rounded-[2rem] p-8 md:p-12 hover:bg-dark-700/80 transition-colors border border-white/5 gsap-fade-up relative overflow-hidden group hover-elevate">
-                    <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <svg class="w-32 h-32 text-lime" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
-                                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z">
-                            </path>
-                        </svg>
-                    </div>
-                    <h3 class="font-display text-4xl font-bold uppercase text-outline-white mb-8 relative z-10">Inbound
-                        &<br>Acquisition</h3>
-                    <ul class="space-y-8 text-gray-300 relative z-10">
-                        <li class="flex items-start">
-                            <span class="mr-4 mt-1 text-lime shrink-0" aria-hidden="true">
-                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong class="text-white block text-lg mb-2">SEO & Content Strategy</strong>
-                                Building search-first content systems around buyer intent, information architecture and
-                                long-term organic growth.
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="mr-4 mt-1 text-lime shrink-0" aria-hidden="true">
-                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M9.75 3.75h4.5v4.5h-4.5v-4.5zM3.75 9.75h4.5v4.5h-4.5v-4.5zM15.75 9.75h4.5v4.5h-4.5v-4.5zM9.75 15.75h4.5v4.5h-4.5v-4.5z">
-                                    </path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong class="text-white block text-lg mb-2">AI-Assisted Content</strong>
-                                Using AI to accelerate research, drafting and iteration while keeping strategy, accuracy
-                                and editorial judgement firmly human.
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="mr-4 mt-1 text-lime shrink-0" aria-hidden="true">
-                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122">
-                                    </path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong class="text-white block text-lg mb-2">Website & Lead Capture</strong>
-                                Designing landing pages, lead journeys and CRM touchpoints that turn interest into
-                                qualified conversations.
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-dark-700 rounded-[2rem] p-8 md:p-12 hover:bg-dark-700/80 transition-colors border border-white/5 gsap-fade-up relative overflow-hidden group hover-elevate"
-                    style="transition-delay: 0.1s;">
-                    <div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <svg class="w-32 h-32 text-lime" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
-                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="font-display text-4xl font-bold uppercase text-outline-white mb-8 relative z-10">Outbound
-                        &<br>Enablement</h3>
-                    <ul class="space-y-8 text-gray-300 relative z-10">
-                        <li class="flex items-start">
-                            <span class="mr-4 mt-1 text-lime shrink-0" aria-hidden="true">
-                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
-                                    </path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong class="text-white block text-lg mb-2">Account-Based Outreach</strong>
-                                Researching accounts, identifying buying signals and building personalised outbound
-                                campaigns for high-value prospects.
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="mr-4 mt-1 text-lime shrink-0" aria-hidden="true">
-                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z">
-                                    </path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong class="text-white block text-lg mb-2">Campaign Execution</strong>
-                                Running coordinated campaigns across email, LinkedIn, paid media and partner channels
-                                with a consistent message throughout.
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <span class="mr-4 mt-1 text-lime shrink-0" aria-hidden="true">
-                                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"></path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong class="text-white block text-lg mb-2">Sales Enablement</strong>
-                                Creating the messaging, decks, one-pagers and supporting content that help technical
-                                teams communicate with confidence.
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="bg-dark-900 py-24 relative overflow-hidden motion-bg border-t border-white/5">
-        <div class="max-w-4xl mx-auto px-6 md:px-12 relative z-10">
-            <div class="mb-16 gsap-fade-up">
-                <h2 class="font-display text-5xl md:text-7xl font-bold uppercase text-white">Track <span
-                        class="text-lime text-outline">Record</span></h2>
-                <p class="mt-4 text-gray-400 text-lg">A timeline of the companies I've helped scale and the impact
-                    delivered.</p>
-            </div>
-
-            <div class="space-y-8">
-                <div
-                    class="bg-dark-800 rounded-[2rem] border border-white/10 p-2 md:p-4 relative group gsap-fade-up hover-elevate">
-                    <button
-                        class="accordion-btn w-full p-6 md:p-8 flex flex-col md:flex-row justify-between items-start md:items-center text-left focus:outline-none rounded-2xl hover:bg-white/5 transition-colors group/btn">
-                        <div>
-                            <h3 class="font-display text-3xl md:text-4xl font-bold uppercase text-white mb-2">
-                                SquareShift</h3>
-                            <p class="text-lime font-mono text-sm uppercase tracking-wider">Google Cloud | Data | GenAI
-                                Partner</p>
-                            <h4 class="text-lg font-medium mt-4 text-gray-300">Business Development Representative</h4>
-                        </div>
-                        <div class="flex items-center gap-6 mt-6 md:mt-0">
-                            <span
-                                class="px-5 py-2.5 bg-dark-700 rounded-full text-xs uppercase tracking-widest text-gray-400 border border-white/5">Mar
-                                2025 - Mar 2026</span>
-                            <div
-                                class="h-10 w-10 rounded-full border border-white/10 flex items-center justify-center bg-dark-900 text-lime group-hover/btn:border-lime transition-all">
-                                <svg class="w-6 h-6 accordion-icon transition-transform duration-400" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </div>
-                        </div>
-                    </button>
-
-                    <div class="accordion-wrapper">
-                        <div class="accordion-inner px-6 md:px-8 pb-8">
-                            <div class="w-full h-px bg-white/10 my-6"></div>
-                            <div class="space-y-3">
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">SEO & Organic Growth</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Built and scaled the company's organic search presence through technical
-                                                SEO, content strategy, information architecture and ongoing performance
-                                                optimisation.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Go-to-Market</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Planned and executed go-to-market initiatives for cloud, AI and data
-                                                services by aligning positioning, campaigns and partner marketing
-                                                efforts.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Demand Generation</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Executed integrated inbound and outbound campaigns across search, email,
-                                                social and events to generate awareness, engagement and qualified
-                                                opportunities.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Account-Based Marketing</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Researched target accounts, built personalised outreach campaigns and
-                                                supported enterprise pipeline progression through strategic account
-                                                engagement.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Sales Enablement</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Created the messaging, presentations, one-pagers and technical
-                                                collateral that helped sales teams communicate complex solutions with
-                                                clarity.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Website & Conversion</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Managed the company website, developed landing pages and improved lead
-                                                capture journeys to support marketing and sales objectives.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Marketing Operations</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Managed HubSpot CRM, campaign reporting and marketing workflows to
-                                                ensure reliable lead management and measurable campaign performance.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">AI & Automation</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Designed AI-assisted workflows that streamlined research, content
-                                                production and repetitive marketing tasks while improving consistency
-                                                across deliverables.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="bg-dark-800 rounded-[2rem] border border-white/10 p-2 md:p-4 relative group gsap-fade-up hover-elevate">
-                    <button
-                        class="accordion-btn w-full p-6 md:p-8 flex flex-col md:flex-row justify-between items-start md:items-center text-left focus:outline-none rounded-2xl hover:bg-white/5 transition-colors group/btn">
-                        <div>
-                            <h3 class="font-display text-3xl md:text-4xl font-bold uppercase text-white mb-2">Autoprint
-                                Machinery</h3>
-                            <p class="text-blue-400 font-mono text-sm uppercase tracking-wider">India's leading Printing
-                                Machinery Manufacturers</p>
-                            <h4 class="text-lg font-medium mt-4 text-gray-300">Digital Marketing Intern</h4>
-                        </div>
-                        <div class="flex items-center gap-6 mt-6 md:mt-0">
-                            <span
-                                class="px-5 py-2.5 bg-dark-700 rounded-full text-xs uppercase tracking-widest text-gray-400 border border-white/5">2024</span>
-                            <div
-                                class="h-10 w-10 rounded-full border border-white/10 flex items-center justify-center bg-dark-900 text-lime group-hover/btn:border-lime transition-all">
-                                <svg class="w-6 h-6 accordion-icon transition-transform duration-400" fill="none"
-                                    stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </div>
-                        </div>
-                    </button>
-
-                    <div class="accordion-wrapper">
-                        <div class="accordion-inner px-6 md:px-8 pb-8">
-                            <div class="w-full h-px bg-white/10 my-6"></div>
-                            <div class="space-y-3">
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Lead Qualification &
-                                            Research</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Analyzed and scored inbound B2B prospects across digital marketplaces.
-                                                Conducted deep-dive research into prospect behavior to ensure sales
-                                                teams prioritised high-intent opportunities effectively.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Pipeline Analysis</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Systematically analyzed pipeline progression to identify product
-                                                limitations and friction points that impacted prospect drop-offs across
-                                                the buyer journey.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="border border-white/10 rounded-xl bg-dark-900/50">
-                                    <button
-                                        class="accordion-btn w-full px-6 py-4 flex justify-between items-center text-left hover:bg-white/5 transition-colors focus:outline-none">
-                                        <span class="font-semibold text-lg text-white">Content Marketing</span>
-                                        <svg class="w-5 h-5 transition-transform duration-400 accordion-icon text-lime shrink-0"
-                                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M19 9l-7 7-7-7"></path>
-                                        </svg>
-                                    </button>
-                                    <div class="accordion-wrapper">
-                                        <div class="accordion-inner">
-                                            <div class="px-6 pb-5 pt-1 text-gray-400 leading-relaxed">
-                                                Supported digital content initiatives and optimized website content
-                                                architecture to improve product visibility and engagement across target
-                                                manufacturing sectors.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="portfolio-section"
-        class="py-24 bg-dark-800 border-t border-white/5 motion-bg overflow-hidden relative">
-        <div class="absolute inset-0 bg-grid opacity-30 z-0"></div>
-        <div class="ambient-orb w-[40vw] h-[40vw] bg-lime/10 top-[20%] left-[20%] z-0 mix-blend-screen"></div>
-
-        <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-
-            <div id="portfolio-carousel" class="relative overflow-hidden w-full">
-                <div id="portfolio-track" class="slider-track flex w-full">
-
-                    <div class="portfolio-slide shrink-0 px-1">
-                        <div class="mb-12">
-                            <p class="text-lime font-mono text-sm uppercase tracking-[0.3em] mb-2">My Portfolio</p>
-                            <h2 class="font-display text-5xl md:text-6xl font-bold uppercase text-white mb-4">Projects &
-                                Impact</h2>
-                            <p class="text-gray-400">A collection of projects across SEO, GTM systems, sales enablement
-                                and workflow automation.</p>
-                        </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-8">
-                            <div class="bg-dark-900/80 p-8 rounded-[2rem] border border-white/10 hover-elevate">
-                                <h3 class="text-lime font-mono text-sm uppercase mb-2">SEO Growth</h3>
-                                <h4 class="text-2xl font-bold mb-2">Organic Search</h4>
-                                <p class="text-gray-400 mb-6">700K+ Search Impressions: How I built an inbound SEO
-                                    engine for a Google Cloud consulting company.</p>
-                                <a href="#"
-                                    class="inline-flex items-center text-white hover:text-lime underline underline-offset-4 font-semibold">Read
-                                    Case Study <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor"
-                                        viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                    </svg></a>
-                            </div>
-                            <div class="bg-dark-900/80 p-8 rounded-[2rem] border border-white/10 hover-elevate">
-                                <h3 class="text-lime font-mono text-sm uppercase mb-2">Sales Enablement</h3>
-                                <h4 class="text-2xl font-bold mb-2">Enterprise Assets</h4>
-                                <p class="text-gray-400 mb-6">Technical one-pagers, pitch decks and collateral built for
-                                    Cloud, AI and Data services.</p>
-                                <a href="#"
-                                    class="inline-flex items-center text-white hover:text-lime underline underline-offset-4 font-semibold">View
-                                    Asset Library <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor"
-                                        viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                    </svg></a>
-                            </div>
-                            <div class="bg-dark-900/80 p-8 rounded-[2rem] border border-white/10 hover-elevate">
-                                <h3 class="text-lime font-mono text-sm uppercase mb-2">Clay Workflow Engineering</h3>
-                                <h4 class="text-2xl font-bold mb-2">Prospecting Automation</h4>
-                                <p class="text-gray-400 mb-6">Building lead qualification workflows using Clay formulas,
-                                    enrichment and trigger-based filtering.</p>
-                                <a href="#"
-                                    class="inline-flex items-center text-white hover:text-lime underline underline-offset-4 font-semibold">Watch
-                                    Loom <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor"
-                                        viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                    </svg></a>
-                            </div>
-                            <div class="bg-dark-900/80 p-8 rounded-[2rem] border border-white/10 hover-elevate">
-                                <h3 class="text-lime font-mono text-sm uppercase mb-2">Workflow Automation</h3>
-                                <h4 class="text-2xl font-bold mb-2">Operations</h4>
-                                <p class="text-gray-400 mb-6">Analysing repetitive marketing tasks and turning them into
-                                    automated Clay workflows.</p>
-                                <a href="#"
-                                    class="inline-flex items-center text-white hover:text-lime underline underline-offset-4 font-semibold">Watch
-                                    Loom <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor"
-                                        viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
-                                    </svg></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-slide shrink-0 px-1">
-                        <div class="mb-12">
-                            <p class="text-lime font-mono text-sm uppercase tracking-[0.3em] mb-2">Company Culture</p>
-                            <h2 class="font-display text-5xl md:text-6xl font-bold uppercase text-white mb-4">Beyond the
-                                Desk</h2>
-                            <p class="text-gray-400">Marketing extends internally. Helping build employer branding
-                                through visual storytelling.</p>
-                        </div>
-                        <div
-                            class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center bg-dark-900/60 rounded-[2.5rem] border border-white/10 overflow-hidden pb-0 hover-elevate">
-                            <div class="p-8 md:p-12 order-2 lg:order-1">
-                                <h3 class="text-3xl font-bold text-white mb-6">Visual Storytelling & Brand Culture</h3>
-                                <div class="space-y-6 text-gray-300 leading-relaxed">
-                                    <p>
-                                        I believe marketing extends beyond external campaigns and into the core of an
-                                        organisation's culture. I actively contribute to internal employer branding out
-                                        of goodwill, leveraging my skills in photography and video editing.
-                                    </p>
-                                    <p>
-                                        Whether it's capturing authentic, candid moments during company events, or
-                                        producing high-quality highlight reels to showcase our team's dynamic, I enjoy
-                                        helping companies build a stronger internal brand and elevate their visibility.
-                                    </p>
-                                    <a href="https://www.linkedin.com/posts/christmasatsquareshift-ugcPost-7409948276466257920-l6RY/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAC-UQI8BeftPaYVC891Wy2Dpzlz53mbNTvY" target="_blank"
-                                    class="inline-flex items-center gap-2 mt-8 text-lime font-medium hover:gap-3 transition-all">
-                                    Watch Event Highlights
-                                    <i class="ph ph-arrow-up-right"></i>
-                                </a>
-
-                                </div>
-                                <div class="flex gap-3 mt-8">
-                                    <span
-                                        class="px-4 py-2 bg-dark-800 rounded-full text-xs font-mono uppercase text-lime border border-lime/20">Photography</span>
-                                    <span
-                                        class="px-4 py-2 bg-dark-800 rounded-full text-xs font-mono uppercase text-lime border border-lime/20">Video
-                                        Editing</span>
-                                    
-                                </div>
-                            </div>
-                            <div class="order-1 lg:order-2 h-[300px] lg:h-full relative overflow-hidden">
-                                <img src="assets/images/companies/Workspace.jpg" alt="Event Photography" loading="lazy"
-                                    class="absolute inset-0 w-full h-full object-cover">
-                                <div
-                                    class="absolute inset-0 bg-gradient-to-l from-transparent to-dark-900/90 lg:block hidden">
-                                </div>
-                                <div
-                                    class="absolute inset-0 bg-gradient-to-t from-dark-900/90 to-transparent lg:hidden block">
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="portfolio-slide shrink-0 px-1">
-                        <div class="mb-12">
-                            <p class="text-lime font-mono text-sm uppercase tracking-[0.3em] mb-2">Tech Stack</p>
-                            <h2 class="font-display text-5xl md:text-6xl font-bold uppercase text-white mb-4">Behind the
-                                work</h2>
-                            <p class="text-gray-400 max-w-3xl">The finished work is usually the easy part to notice. The
-                                conversations, research, iterations and small decisions that shape it are less visible.
-                                This is the path I follow to build systems.</p>
-                        </div>
-
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-8">
-                            <div
-                                class="bg-dark-900/80 rounded-[2rem] border border-white/10 p-8 relative overflow-hidden group hover-elevate">
-                                <div
-                                    class="absolute -right-6 -top-6 text-[10rem] font-display font-extrabold text-white/5 leading-none select-none transition-transform duration-500 group-hover:scale-110">
-                                    1</div>
-                                <div class="relative z-10">
-                                    <div
-                                        class="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-lime/20 bg-lime/10 text-lime text-xs font-bold uppercase tracking-widest mb-6">
-                                        Discover</div>
-                                    <h3 class="text-xl font-bold text-white mb-2">Research the market and the buyer.
-                                    </h3>
-                                    <p class="text-gray-500 text-xs font-mono uppercase tracking-widest mb-6">Research &
-                                        Insights</p>
-                                    <p class="text-gray-300 text-sm leading-relaxed">Clay · Apollo · LinkedIn Sales
-                                        Navigator · SEMrush · Google Search · Google Trends</p>
-                                </div>
-                            </div>
-
-                            <div
-                                class="bg-dark-900/80 rounded-[2rem] border border-white/10 p-8 relative overflow-hidden group hover-elevate">
-                                <div
-                                    class="absolute -right-6 -top-6 text-[10rem] font-display font-extrabold text-white/5 leading-none select-none transition-transform duration-500 group-hover:scale-110">
-                                    2</div>
-                                <div class="relative z-10">
-                                    <div
-                                        class="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-lime/20 bg-lime/10 text-lime text-xs font-bold uppercase tracking-widest mb-6">
-                                        Shape</div>
-                                    <h3 class="text-xl font-bold text-white mb-2">Turn insights into messaging and
-                                        offers.</h3>
-                                    <p class="text-gray-500 text-xs font-mono uppercase tracking-widest mb-6">Strategy &
-                                        Creation</p>
-                                    <p class="text-gray-300 text-sm leading-relaxed">Canva · ChatGPT · Gemini · Google
-                                        Workspace · Notion · Claude</p>
-                                </div>
-                            </div>
-
-                            <div
-                                class="bg-dark-900/80 rounded-[2rem] border border-white/10 p-8 relative overflow-hidden group hover-elevate">
-                                <div
-                                    class="absolute -right-6 -top-6 text-[10rem] font-display font-extrabold text-white/5 leading-none select-none transition-transform duration-500 group-hover:scale-110">
-                                    3</div>
-                                <div class="relative z-10">
-                                    <div
-                                        class="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-lime/20 bg-lime/10 text-lime text-xs font-bold uppercase tracking-widest mb-6">
-                                        Reach</div>
-                                    <h3 class="text-xl font-bold text-white mb-2">Execute across outbound and inbound
-                                        channels.</h3>
-                                    <p class="text-gray-500 text-xs font-mono uppercase tracking-widest mb-6">Execution
-                                    </p>
-                                    <p class="text-gray-300 text-sm leading-relaxed">HubSpot · Wix Studio · WordPress ·
-                                        Instantly · LinkedIn/Google Ads · GA4</p>
-                                </div>
-                            </div>
-
-                            <div
-                                class="bg-dark-900/80 rounded-[2rem] border border-white/10 p-8 relative overflow-hidden group hover-elevate">
-                                <div
-                                    class="absolute -right-6 -top-6 text-[10rem] font-display font-extrabold text-white/5 leading-none select-none transition-transform duration-500 group-hover:scale-110">
-                                    4</div>
-                                <div class="relative z-10">
-                                    <div
-                                        class="inline-flex items-center gap-3 px-4 py-2 rounded-full border border-lime/20 bg-lime/10 text-lime text-xs font-bold uppercase tracking-widest mb-6">
-                                        Automate</div>
-                                    <h3 class="text-xl font-bold text-white mb-2">Remove repeat work and keep momentum
-                                        high.</h3>
-                                    <p class="text-gray-500 text-xs font-mono uppercase tracking-widest mb-6">Automation
-                                    </p>
-                                    <p class="text-gray-300 text-sm leading-relaxed">Custom GPTs · APIs · Make · Zapier
-                                        · HubSpot Workflows</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-slide shrink-0 px-1 overflow-hidden">
-                        <div class="mb-6">
-                            <p class="text-lime font-mono text-sm uppercase tracking-[0.3em] mb-2">Selected Impact</p>
-                            <h2 class="font-display text-5xl md:text-6xl font-bold uppercase text-white mb-4">
-                                Initiatives & <span class="text-lime text-outline">Results</span></h2>
-                            <p class="text-gray-400">Swipe or hover through the stack below to uncover a few initiatives
-                                that shaped how I think about growth and execution.</p>
-                        </div>
-
-                        <div class="horizontal-scroll-wrapper w-full group/deck">
-                            <div
-                                class="horizontal-stack-card bg-gradient-to-br from-dark-800 to-dark-900 rounded-[2rem] border border-white/10 hover:border-lime p-8 flex flex-col justify-between h-[400px]">
-                                <div>
-                                    <div class="flex items-center justify-between mb-6">
-                                        <div
-                                            class="flex h-10 w-10 items-center justify-center rounded-xl bg-lime/10 text-lime">
-                                            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                    d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
-                                            </svg>
-                                        </div>
-                                        <span
-                                            class="px-3 py-1 bg-lime text-black rounded-full text-[10px] font-bold uppercase tracking-widest">700K+
-                                            Impressions</span>
-                                    </div>
-                                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-3">Inbound Engine
-                                    </h3>
-                                    <p class="text-gray-400 leading-relaxed text-sm">Built the company's first
-                                        structured SEO programme, turning technical service pages into a long-term
-                                        acquisition channel through technical SEO and content strategy.</p>
-                                </div>
-                                <div class="mt-4 pt-4 border-t border-white/5">
-                                    <p class="text-3xl font-display font-bold text-lime mb-1">10×</p>
-                                    <p class="text-[10px] font-mono uppercase tracking-widest text-gray-500">Organic
-                                        Visibility</p>
-                                </div>
-                            </div>
-
-                            <div
-                                class="horizontal-stack-card bg-gradient-to-br from-[#12181a] to-dark-900 rounded-[2rem] border border-white/10 hover:border-blue-400 p-8 flex flex-col justify-between h-[400px]">
-                                <div>
-                                    <div class="flex items-center justify-between mb-6">
-                                        <div
-                                            class="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-500/10 text-blue-400">
-                                            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z">
-                                                </path>
-                                            </svg>
-                                        </div>
-                                        <span
-                                            class="px-3 py-1 border border-blue-400/30 text-blue-400 rounded-full text-[10px] font-bold uppercase tracking-widest">Events</span>
-                                    </div>
-                                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-3">Executive
-                                        Events</h3>
-                                    <p class="text-gray-400 leading-relaxed text-sm">Executed integrated campaigns for
-                                        AI and analytics events across North America, combining outbound, LinkedIn,
-                                        partner marketing and organic promotion.</p>
-                                </div>
-                                <div class="mt-4 pt-4 border-t border-white/5 flex gap-4">
-                                    <div>
-                                        <p class="text-xl font-bold text-white mb-1">540+</p>
-                                        <p class="text-[10px] font-mono uppercase tracking-widest text-gray-500">
-                                            Registrations</p>
-                                    </div>
-                                    <div>
-                                        <p class="text-xl font-bold text-blue-400 mb-1">250+</p>
-                                        <p class="text-[10px] font-mono uppercase tracking-widest text-gray-500">
-                                            Attendees</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div
-                                class="horizontal-stack-card bg-gradient-to-br from-[#1a1218] to-dark-900 rounded-[2rem] border border-white/10 hover:border-rose-400 p-8 flex flex-col justify-between h-[400px]">
-                                <div>
-                                    <div class="flex items-center justify-between mb-6">
-                                        <div
-                                            class="flex h-10 w-10 items-center justify-center rounded-xl bg-rose-500/10 text-rose-400">
-                                            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
-                                                </path>
-                                            </svg>
-                                        </div>
-                                        <span
-                                            class="px-3 py-1 border border-rose-400/30 text-rose-400 rounded-full text-[10px] font-bold uppercase tracking-widest">ABM</span>
-                                    </div>
-                                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-3">Enterprise
-                                        Target</h3>
-                                    <p class="text-gray-400 leading-relaxed text-sm">Designed an account-based GTM
-                                        motion identifying migration opportunities within enterprise BI environments,
-                                        progressing accounts to technical assessment.</p>
-                                </div>
-                                <div class="mt-4 pt-4 border-t border-white/5">
-                                    <div
-                                        class="flex items-center gap-3 text-white/70 text-[10px] font-mono uppercase tracking-widest">
-                                        <strong class="text-rose-400 text-base">19</strong> Target Accounts
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div
-                                class="horizontal-stack-card bg-gradient-to-br from-[#181a12] to-dark-900 rounded-[2rem] border border-white/10 hover:border-yellow-400 p-8 flex flex-col justify-between h-[400px]">
-                                <div>
-                                    <div class="flex items-center justify-between mb-6">
-                                        <div
-                                            class="flex h-10 w-10 items-center justify-center rounded-xl bg-yellow-500/10 text-yellow-400">
-                                            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                    d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
-                                                </path>
-                                            </svg>
-                                        </div>
-                                    </div>
-                                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-3">Regional GTM
-                                    </h3>
-                                    <p class="text-gray-400 leading-relaxed text-sm">Supported Google Cloud co-selling
-                                        initiatives for Gemini Enterprise, contributing to regional GTM campaigns
-                                        targeting buyers in Singapore.</p>
-                                </div>
-                            </div>
-
-                            <div
-                                class="horizontal-stack-card bg-gradient-to-br from-[#12121a] to-dark-900 rounded-[2rem] border border-white/10 hover:border-purple-400 p-8 flex flex-col justify-between h-[400px]">
-                                <div>
-                                    <div class="flex items-center justify-between mb-6">
-                                        <div
-                                            class="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-500/10 text-purple-400">
-                                            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                    d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2 2 0 00-2-2h-2">
-                                                </path>
-                                            </svg>
-                                        </div>
-                                    </div>
-                                    <h3 class="font-display text-2xl font-bold uppercase text-white mb-3">Sales
-                                        Enablement</h3>
-                                    <p class="text-gray-400 leading-relaxed text-sm">Developed migration playbooks,
-                                        solution decks, one-pagers and technical collateral that supported enterprise
-                                        conversations from discovery through proposal.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-
-                <div class="mt-6 flex justify-center items-center gap-3 w-full">
-                    <button type="button" class="portfolio-dot slider-dot h-2 rounded-full bg-white/20 w-8"
-                        data-slide="0" aria-label="Show Projects" aria-current="true"></button>
-                    <button type="button" class="portfolio-dot slider-dot h-2 rounded-full bg-white/20 w-8"
-                        data-slide="1" aria-label="Show Culture" aria-current="false"></button>
-                    <button type="button" class="portfolio-dot slider-dot h-2 rounded-full bg-white/20 w-8"
-                        data-slide="2" aria-label="Show Stack" aria-current="false"></button>
-                    <button type="button" class="portfolio-dot slider-dot h-2 rounded-full bg-white/20 w-8"
-                        data-slide="3" aria-label="Show Impact" aria-current="false"></button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="py-24 bg-dark-900 border-t border-white/5 motion-bg">
-        <div class="max-w-7xl mx-auto px-6 md:px-12">
-            <div class="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] items-start">
-                <div class="gsap-fade-up">
-                    <p class="text-lime font-mono text-sm uppercase tracking-[0.3em] mb-3">Education trail</p>
-                    <h3 class="font-display text-4xl md:text-5xl font-bold uppercase leading-tight text-white">The path
-                        behind the work</h3>
-                    <p class="mt-5 text-gray-400 text-lg leading-relaxed max-w-md">
-                        A quick view of the places that shaped how I think, learn, and build.
-                    </p>
-                </div>
-                <div class="grid gap-4">
-                    <div
-                        class="gsap-fade-up rounded-[2rem] border border-white/10 bg-dark-800 p-6 md:p-7 flex gap-4 items-start hover-elevate">
-                        <div
-                            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-lime text-black shadow-[0_0_15px_rgba(210,255,0,0.4)]">
-                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 14l9-5-9-5-9 5 9 5z"></path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 14l6.16-3.422a12 12 0 010 6.844L12 21l-6.16-3.578a12 12 0 010-6.844L12 14z">
-                                </path>
-                            </svg>
-                        </div>
-                        <div>
-                            <p class="text-xs uppercase tracking-[0.25em] text-gray-500 mb-2">Schooling</p>
-                            <h4 class="text-2xl font-semibold text-white">SLR Rotary Vidyalaya, Rajapalayam</h4>
-                            <p class="text-gray-400 mt-2 leading-relaxed">The foundation for discipline, curiosity, and
-                                consistent learning.</p>
-                        </div>
-                    </div>
-                    <div
-                        class="gsap-fade-up rounded-[2rem] border border-white/10 bg-dark-800 p-6 md:p-7 flex gap-4 items-start hover-elevate">
-                        <div
-                            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-lime text-black shadow-[0_0_15px_rgba(210,255,0,0.4)]">
-                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 8c-2.21 0-4 1.79-4 4v5h8v-5c0-2.21-1.79-4-4-4z"></path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M8 12V8a4 4 0 118 0v4"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <p class="text-xs uppercase tracking-[0.25em] text-gray-500 mb-2">Undergraduate</p>
-                            <h4 class="text-2xl font-semibold text-white">Kalasalingam Academy of Research and
-                                Education, Krishnankoil</h4>
-                            <p class="text-gray-400 mt-2 leading-relaxed">B.Sc. Computer Science, where the technical
-                                lens began to sharpen.</p>
-                        </div>
-                    </div>
-                    <div
-                        class="gsap-fade-up rounded-[2rem] border border-white/10 bg-dark-800 p-6 md:p-7 flex gap-4 items-start hover-elevate">
-                        <div
-                            class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-lime text-black shadow-[0_0_15px_rgba(210,255,0,0.4)]">
-                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 6l-6 4 6 4 6-4-6-4z"></path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 10v4">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 10v4">
-                                </path>
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14v4">
-                                </path>
-                            </svg>
-                        </div>
-                        <div>
-                            <p class="text-xs uppercase tracking-[0.25em] text-gray-500 mb-2">Postgraduate</p>
-                            <h4 class="text-2xl font-semibold text-white">Sri Krishna College of Engineering and
-                                Technology</h4>
-                            <p class="text-gray-400 mt-2 leading-relaxed">MBA in Marketing, where strategy, positioning,
-                                and business thinking came together.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact-form" class="py-24 bg-black border-t border-white/5 motion-bg">
-        <div class="max-w-3xl mx-auto px-6">
-            <h2 class="font-display text-4xl font-bold uppercase text-white mb-12 text-center gsap-fade-up">Get in touch
-            </h2>
-            <form action="https://formspree.io/f/mykqpwzw" method="POST" class="space-y-6 gsap-fade-up">
-                <div>
-                    <label class="block text-sm uppercase text-gray-400 mb-2">Name</label>
-                    <input type="text" name="name" required
-                        class="w-full bg-dark-800 border border-white/10 p-4 text-white rounded-xl focus:border-lime outline-none transition-all">
-                </div>
-                <div>
-                    <label class="block text-sm uppercase text-gray-400 mb-2">Email</label>
-                    <input type="email" name="email" required
-                        class="w-full bg-dark-800 border border-white/10 p-4 text-white rounded-xl focus:border-lime outline-none transition-all">
-                </div>
-                <div>
-                    <label class="block text-sm uppercase text-gray-400 mb-2">Message</label>
-                    <textarea name="message" rows="5" required
-                        class="w-full bg-dark-800 border border-white/10 p-4 text-white rounded-xl focus:border-lime outline-none transition-all"></textarea>
-                </div>
-                <button type="submit"
-                    class="w-full px-8 py-4 bg-lime text-black font-display font-bold uppercase tracking-wider rounded-xl hover:scale-105 transition-transform duration-300">Send
-                    Message</button>
-            </form>
-        </div>
-    </section>
-
-    <footer id="contact"
-        class="bg-black pt-32 pb-12 px-6 md:px-12 relative overflow-hidden border-t border-white/10 motion-bg">
-        <div
-            class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-lime/10 via-transparent to-transparent opacity-50">
-        </div>
-
-        <div class="max-w-7xl mx-auto relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-16">
-                <div>
-                    <h2 class="font-display text-5xl md:text-7xl font-bold uppercase mb-6 leading-[0.9]">
-                        Always <br>
-                        <span class="text-lime">Driving</span> <br>
-                        <span class="text-outline">Revenue.</span>
-                    </h2>
-                    <p class="text-gray-400 text-lg md:text-xl max-w-md">Ready to scale your go-to-market engine? Let's
-                        build pipelines that actually convert.</p>
-                </div>
-
-                <div class="flex flex-col justify-end lg:items-end space-y-6">
-                    <a href="mailto:writetosaai@gmail.com"
-                        class="text-2xl md:text-4xl font-display font-medium hover:text-lime transition-colors">writetosaai@gmail.com</a>
-                    <a href="tel:+917667676973"
-                        class="text-2xl md:text-4xl font-display font-medium hover:text-lime transition-colors">+91
-                        76676 76973</a>
-
-                    <div class="flex gap-6 mt-8">
-                        <a href="https://linkedin.com/in/saaiboopathy" target="_blank"
-                            class="w-14 h-14 rounded-full border border-white/20 flex items-center justify-center hover:bg-lime hover:text-black hover:border-lime transition-all duration-300">
-                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                            </svg>
-                        </a>
-                        <a href="#"
-                            class="w-14 h-14 rounded-full border border-white/20 flex items-center justify-center hover:bg-lime hover:text-black hover:border-lime transition-all duration-300">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
-                                </path>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-2 md:flex gap-x-8 gap-y-4 mb-12 border-t border-white/10 pt-12">
-                <a href="#expertise"
-                    class="text-gray-400 hover:text-lime text-sm uppercase tracking-widest font-semibold transition-colors">Expertise</a>
-                <a href="#experience"
-                    class="text-gray-400 hover:text-lime text-sm uppercase tracking-widest font-semibold transition-colors">Experience</a>
-                <a href="#portfolio-section"
-                    class="text-gray-400 hover:text-lime text-sm uppercase tracking-widest font-semibold transition-colors">Portfolio
-                    / Stack</a>
-                <a href="#contact-form"
-                    class="text-gray-400 hover:text-lime text-sm uppercase tracking-widest font-semibold transition-colors">Contact</a>
-            </div>
-
-            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
-                <div class="flex gap-4 md:gap-8 flex-wrap justify-center text-center">
-                    <p class="text-gray-500 text-sm font-mono uppercase tracking-widest">© 2026 Saaiboopathy P.</p>
-                    <p class="text-gray-500 text-sm font-mono uppercase tracking-widest">Rajapalayam, Tamil Nadu</p>
-                </div>
-
-                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
-                    class="flex items-center gap-2 text-white/50 hover:text-lime text-sm font-mono uppercase tracking-widest transition-colors group">
-                    Back to Top
-                    <svg class="w-4 h-4 transform group-hover:-translate-y-1 transition-transform" fill="none"
-                        stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
-                    </svg>
-                </button>
-            </div>
-        </div>
-    </footer>
-
-    <div id="coach-container" class="fixed bottom-0 right-4 md:right-8 z-50 flex items-end coach-container">
-        <div id="coach-hover-bubble"
-            class="absolute bottom-[90%] right-[50%] mb-4 opacity-0 pointer-events-none transition-opacity duration-300 bg-white text-black px-5 py-2.5 rounded-xl text-sm font-serif font-medium shadow-xl whitespace-nowrap z-40 border border-gray-200">
-            "I'm Jose Mourinho."
-            <div
-                class="absolute -bottom-1.5 right-6 w-3 h-3 bg-white transform rotate-45 border-b border-r border-gray-200">
-            </div>
-        </div>
-
-        <div id="coach-bubble"
-            class="opacity-0 pointer-events-none translate-y-4 absolute bottom-[90%] mb-4 right-[60%] md:right-[40%] w-[260px] md:w-[320px] paper-texture border border-[#E8E4D9] rounded-2xl p-5 shadow-[0_20px_40px_-10px_rgba(0,0,0,0.5)] transition-all duration-300 z-50">
-            <p id="coach-message"
-                class="text-dark-900 font-serif text-[14px] md:text-[15px] leading-relaxed relative z-10 italic"></p>
-            <button id="close-coach"
-                class="absolute top-3 right-3 text-gray-400 hover:text-black transition-colors z-20"
-                aria-label="Close Note">
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
-                    </path>
+    <main>
+      <div class="view" data-view="home">
+        <div class="hero">
+          <canvas id="pipe" aria-hidden="true"></canvas>
+          <div class="mid">
+            <h1 class="words">
+              <span>I'm</span> <span>Saai,</span><br /><i><span>a</span> <span>GTM</span> <span>engineer</span></i>
+            </h1>
+            <p class="rv">I build revenue systems that turn scattered data and outreach into qualified pipeline</p>
+            <a class="btn" href="/projects/">See the work <span>→</span></a>
+          </div>
+          <ol class="moves">
+            <li>
+              <div class="mk">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <ellipse cx="10" cy="5.5" rx="6.5" ry="2.8" />
+                  <path
+                    d="M3.500 5.500v11c0 1.600 2.900 2.800 6.500 2.800M3.500 11c0 1.600 2.900 2.800 6.500 2.800 1 0 2-.1 2.900-.3M16.500 5.500v4"
+                  />
+                  <path d="M18 13v8M14 17h8" />
                 </svg>
-            </button>
-            <div
-                class="absolute -bottom-2 right-8 w-4 h-4 bg-[#FFFDF7] border-b border-r border-[#E8E4D9] transform rotate-45">
-            </div>
+              </div>
+              <div class="tx">
+                <p class="z">Build-up</p>
+                <h3>Enrich</h3>
+                <p>Find the right accounts and clean the data</p>
+                <div class="tl" aria-label="Tools: TheirStack, Apollo">
+                  <i><img class="lg" src="https://www.google.com/s2/favicons?domain=theirstack.com&amp;sz=128" alt="" data-f="T" /></i
+                  ><i><img class="lg" src="https://www.google.com/s2/favicons?domain=apollo.io&amp;sz=128" alt="" data-f="A" /></i>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="mk">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="5" cy="12" r="2.600" />
+                  <circle cx="19" cy="5" r="2.600" />
+                  <circle cx="19" cy="12" r="2.600" />
+                  <circle cx="19" cy="19" r="2.600" />
+                  <path d="M7.600 12h8.800M7 10.300C11 9 11 5 16.400 5M7 13.700C11 15 11 19 16.400 19" />
+                </svg>
+              </div>
+              <div class="tx">
+                <p class="z">Midfield</p>
+                <h3>Orchestrate</h3>
+                <p>Score, route and time every lead</p>
+                <div class="tl" aria-label="Tools: HubSpot, Google Sheets, Claude">
+                  <i
+                    ><s
+                      class="lg"
+                      style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hubspot.svg); --c: #ff7a59"
+                    ></s></i
+                  ><i
+                    ><s
+                      class="lg"
+                      style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesheets.svg); --c: #34a853"
+                    ></s></i
+                  ><i
+                    ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/claude.svg); --c: #d97757"></s
+                  ></i>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="mk">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21.500 2.500L10.500 13.500M21.500 2.500l-6.800 19-4.200-8-8-4.200z" />
+                </svg>
+              </div>
+              <div class="tx">
+                <p class="z">Attack</p>
+                <h3>Reach out</h3>
+                <p>Start conversations that become pipeline</p>
+                <div class="tl" aria-label="Tools: Instantly, LinkedIn">
+                  <i><img class="lg" src="https://www.google.com/s2/favicons?domain=instantly.ai&amp;sz=128" alt="" data-f="I" /></i
+                  ><i><img class="lg" src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128" alt="" data-f="L" /></i>
+                </div>
+              </div>
+            </li>
+          </ol>
         </div>
-
-        <img src="assets/images/profile/Coach.png" id="coach-img" loading="lazy"
-            class="w-32 md:w-48 h-auto origin-bottom cursor-pointer transition-all duration-300 coach-idle"
-            alt="The Coach">
+        <div class="nums">
+          <div><b data-n="700" data-s="K+">700K+</b>search impressions</div>
+          <div><b data-n="2" data-s="x">2x</b>organic traffic</div>
+          <div><b data-n="540" data-s="+">540+</b>event registrations</div>
+        </div>
+        <div class="sec split">
+          <div class="a1">
+            <div class="hd rv">
+              <p class="k">About</p>
+              <h2>The short version</h2>
+            </div>
+            <p class="lead rv">
+              I started in Computer Science, then took an MBA in Marketing. I am a <mark>systems thinker with a marketer's heart</mark>, and
+              I now build <mark>the machinery behind go-to-market</mark>.
+            </p>
+            <a class="btn" href="/about/">Read my story <span>→</span></a>
+          </div>
+          <figure class="photo a2 rv">
+            <img src="/assets/images/saai-boopathy.jpg" alt="Saai Boopathy in a red T-shirt, smiling" />
+            <figcaption>Saai Boopathy <small>Bangalore</small></figcaption>
+          </figure>
+          <div class="a3 rv">
+            <p class="k">Contact</p>
+            <div class="soc">
+              <a href="mailto:writetosaai@gmail.com"><i>@</i>Email</a
+              ><a href="https://linkedin.com/in/saaiboopathy"
+                ><i><img class="lg" src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128" alt="" data-f="L" /></i
+                >LinkedIn</a
+              ><a href="https://github.com/saaiboopathy"
+                ><i><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/github.svg); --c: #181717"></s></i
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="phil">
+          <div class="sec c rv">
+            <p class="k">My philosophy</p>
+            <blockquote>A marketer who can speak to engineers, build with systems, and still write for humans.</blockquote>
+          </div>
+        </div>
+        <div class="dark-band">
+          <div class="sec">
+            <div class="hd rv">
+              <p class="k">Career record</p>
+              <h2>The clubs so far</h2>
+              <p class="s">Three teams, one position: making the pipeline work</p>
+            </div>
+            <a class="more" href="/about/">Full story →</a>
+            <div class="rw">
+              <u class="rail"></u
+              ><a class="row rv" href="/about/"
+                ><i class="logo"
+                  ><img class="lg" src="https://www.google.com/s2/favicons?domain=codilar.com&amp;sz=128" alt="" data-f="C"
+                /></i>
+                <div>
+                  <h3>Codilar Technologies</h3>
+                  <p>Aug 2026 to Nov 2026</p>
+                  <p>GTM Engineer</p>
+                  <div class="chips"><em>RevOps</em><em>Lead scoring</em><em>Apollo</em><em>Instantly</em><em>MCP</em></div>
+                </div></a
+              ><a class="row rv" href="/about/"
+                ><i class="logo"
+                  ><img class="lg" src="https://www.google.com/s2/favicons?domain=squareshift.co&amp;sz=128" alt="" data-f="S"
+                /></i>
+                <div>
+                  <h3>SquareShift</h3>
+                  <p>Mar 2025 to Mar 2026</p>
+                  <p>Business Development Representative, GTM and Marketing Operations</p>
+                  <div class="chips"><em>SEO</em><em>ABM</em><em>HubSpot</em><em>Sales enablement</em></div>
+                </div></a
+              ><a class="row rv" href="/about/"
+                ><i class="logo"
+                  ><img class="lg" src="https://www.google.com/s2/favicons?domain=autoprint.net&amp;sz=128" alt="" data-f="A"
+                /></i>
+                <div>
+                  <h3>Autoprint Machinery Manufacturers</h3>
+                  <p>Jan 2024 to Jun 2024</p>
+                  <p>Digital Marketing Intern</p>
+                  <div class="chips"><em>Lead qualification</em><em>Landing pages</em></div>
+                </div></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="sec">
+          <div class="hd rv c">
+            <p class="k">Match reports</p>
+            <h2>Systems I have built</h2>
+          </div>
+          <div class="tabs" role="tablist">
+            <button role="tab" aria-selected="true">SEO engine</button><button role="tab" aria-selected="false">Audit campaigns</button
+            ><button role="tab" aria-selected="false">Partner events</button><button role="tab" aria-selected="false">Lead scoring</button
+            ><button role="tab" aria-selected="false">Prospect data</button>
+          </div>
+          <div class="card panel">
+            <h3>SEO engine</h3>
+            <p>An inbound acquisition channel, built from nothing</p>
+            <a class="more" href="/projects/">How I did it →</a
+            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <path class="g" d="M30 140H290M30 100H290M30 60H290" />
+              <path class="draw" pathLength="1" d="M30 138C90 134 110 122 150 108S220 84 285 34" />
+              <circle class="pop hot" style="animation-delay: 1.3s" cx="285" cy="34" r="8" />
+            </svg>
+          </div>
+          <div class="card panel" hidden>
+            <h3>Audit campaigns</h3>
+            <p>A useful reason to reopen a conversation</p>
+            <a class="more" href="/projects/">How I did it →</a
+            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <rect class="b" x="50" y="26" width="220" height="32" rx="10" />
+              <path class="g" d="M100 42h120" />
+              <path class="draw" pathLength="1" style="animation-delay: 0.4s" d="M66 42l6 6 12-13" />
+              <rect class="b" x="50" y="68" width="220" height="32" rx="10" />
+              <path class="g" d="M100 84h98" />
+              <path class="draw" pathLength="1" style="animation-delay: 0.8s" d="M66 84l6 6 12-13" />
+              <rect class="b" x="50" y="110" width="220" height="32" rx="10" />
+              <path class="g" d="M100 126h76" />
+              <path class="draw" pathLength="1" style="animation-delay: 1.2000000000000002s" d="M66 126l6 6 12-13" />
+            </svg>
+          </div>
+          <div class="card panel" hidden>
+            <h3>Partner events</h3>
+            <p>Filling rooms for AI and analytics events</p>
+            <a class="more" href="/projects/">How I did it →</a
+            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <rect class="hotf" x="110" y="22" width="100" height="10" rx="5" />
+              <circle class="pop" style="animation-delay: 0s" cx="58" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.09s" cx="87" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.18s" cx="116" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.27s" cx="145" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.36s" cx="174" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.45s" cx="203" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.54s" cx="232" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.63s" cx="261" cy="62" r="8" />
+              <circle class="pop" style="animation-delay: 0.09s" cx="58" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.18s" cx="87" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.27s" cx="116" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.36s" cx="145" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.45s" cx="174" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.54s" cx="203" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.63s" cx="232" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.72s" cx="261" cy="90" r="8" />
+              <circle class="pop" style="animation-delay: 0.18s" cx="58" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.27s" cx="87" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.36s" cx="116" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.45s" cx="145" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.54s" cx="174" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.63s" cx="203" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.72s" cx="232" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.81s" cx="261" cy="118" r="8" />
+              <circle class="pop" style="animation-delay: 0.27s" cx="58" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.36s" cx="87" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.45s" cx="116" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.54s" cx="145" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.63s" cx="174" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.72s" cx="203" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.81s" cx="232" cy="146" r="8" />
+              <circle class="pop" style="animation-delay: 0.9s" cx="261" cy="146" r="8" />
+            </svg>
+          </div>
+          <div class="card panel" hidden>
+            <h3>Lead scoring</h3>
+            <p>Deciding which leads deserve time first</p>
+            <a class="more" href="/projects/">How I did it →</a
+            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <rect class="b" x="50" y="24" width="220" height="18" rx="9" />
+              <rect class="grow hotf" style="animation-delay: 0s" x="50" y="24" width="205" height="18" rx="9" />
+              <rect class="b" x="50" y="56" width="220" height="18" rx="9" />
+              <rect class="grow hotf" style="animation-delay: 0.18s" x="50" y="56" width="168" height="18" rx="9" />
+              <rect class="b" x="50" y="88" width="220" height="18" rx="9" />
+              <rect class="grow dim" style="animation-delay: 0.36s" x="50" y="88" width="96" height="18" rx="9" />
+              <rect class="b" x="50" y="120" width="220" height="18" rx="9" />
+              <rect class="grow dim" style="animation-delay: 0.54s" x="50" y="120" width="58" height="18" rx="9" />
+              <path class="dash" d="M180 12V156" />
+            </svg>
+          </div>
+          <div class="card panel" hidden>
+            <h3>Prospect data</h3>
+            <p>One clean database from many regional lists</p>
+            <a class="more" href="/projects/">How I did it →</a
+            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
+              <rect class="b" x="24" y="16" width="62" height="26" rx="8" />
+              <path class="draw" pathLength="1" style="animation-delay: 0s" d="M86 29C150 29 150 85 212 85" />
+              <rect class="b" x="24" y="53" width="62" height="26" rx="8" />
+              <path class="draw" pathLength="1" style="animation-delay: 0.2s" d="M86 66C150 66 150 85 212 85" />
+              <rect class="b" x="24" y="90" width="62" height="26" rx="8" />
+              <path class="draw" pathLength="1" style="animation-delay: 0.4s" d="M86 103C150 103 150 85 212 85" />
+              <rect class="b" x="24" y="127" width="62" height="26" rx="8" />
+              <path class="draw" pathLength="1" style="animation-delay: 0.6s" d="M86 140C150 140 150 85 212 85" />
+              <rect class="hotf pop" style="animation-delay: 1.2s" x="212" y="50" width="78" height="70" rx="16" />
+            </svg>
+          </div>
+        </div>
+        <div class="sec">
+          <div class="hd rv c">
+            <p class="k">Training ground</p>
+            <h2>The drills behind my game</h2>
+            <p class="s">Five drills, in the order a campaign runs. Pick one to see what I learn from</p>
+          </div>
+          <div class="dr rv">
+            <div class="bd">
+              <svg viewBox="0 0 600 420" aria-hidden="true">
+                <path
+                  class="ck"
+                  d="M14 14H586V406H14zM300 14V406M14 120H92V300H14M586 120H508V300H586M14 172H44V248H14M586 172H556V248H586"
+                />
+                <circle class="ck" cx="300" cy="210" r="62" />
+                <path class="ps" d="M78 319Q101 197 192 126" />
+                <path class="ps" d="M192 126Q283 180 306 286" />
+                <path class="ps" d="M306 286Q329 167 420 101" />
+                <path class="ps" d="M420 101Q505 155 522 260" /></svg
+              ><svg class="tp" viewBox="0 0 600 420" aria-hidden="true">
+                <g class="bl">
+                  <circle r="10" fill="#fff" />
+                  <path fill="#08141A" d="M0-4.200l4 2.900-1.500 4.700h-5L-4-1.300z" />
+                </g>
+              </svg>
+              <div role="tablist" aria-label="Drills">
+                <button type="button" role="tab" id="dt0" aria-controls="dp0" aria-selected="true" tabindex="0" style="left: 13%; top: 76%">
+                  <b>1</b><span>Signal</span></button
+                ><button
+                  type="button"
+                  role="tab"
+                  id="dt1"
+                  aria-controls="dp1"
+                  aria-selected="false"
+                  tabindex="-1"
+                  style="left: 32%; top: 30%"
+                >
+                  <b>2</b><span>Find</span></button
+                ><button
+                  type="button"
+                  role="tab"
+                  id="dt2"
+                  aria-controls="dp2"
+                  aria-selected="false"
+                  tabindex="-1"
+                  style="left: 51%; top: 68%"
+                >
+                  <b>3</b><span>Enrich</span></button
+                ><button
+                  type="button"
+                  role="tab"
+                  id="dt3"
+                  aria-controls="dp3"
+                  aria-selected="false"
+                  tabindex="-1"
+                  style="left: 70%; top: 24%"
+                >
+                  <b>4</b><span>Send</span></button
+                ><button
+                  type="button"
+                  role="tab"
+                  id="dt4"
+                  aria-controls="dp4"
+                  aria-selected="false"
+                  tabindex="-1"
+                  style="left: 87%; top: 62%"
+                >
+                  <b>5</b><span>Learn</span>
+                </button>
+              </div>
+            </div>
+            <div class="dps">
+              <div class="dp" role="tabpanel" id="dp0" aria-labelledby="dt0">
+                <p class="k">Drill 1 of 5</p>
+                <h3>Spot the signal</h3>
+                <p class="wy">Start when something changes at a company, not when a list says so.</p>
+                <ul>
+                  <li>
+                    <a href="https://www.youtube.com/watch?v=ax2IrnqRe2U" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>H</b><img loading="lazy" src="https://i.ytimg.com/vi/ax2IrnqRe2U/hqdefault.jpg" alt="" /><i class="play"
+                            >▶</i
+                          ></span
+                        ></span
+                      ><span class="tt"
+                        ><em>Watch</em><b>How UserPilot scaled with signal-based outbound and ABM</b
+                        ><small>Contact a company because something happened</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://github.com/dgtlmoon/changedetection.io" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>C</b
+                          ><img loading="lazy" src="https://opengraph.githubassets.com/1/dgtlmoon/changedetection.io" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>Changedetection.io</b><small>Alerts when a web page changes</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://f5bot.com/" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv tile"
+                          ><b>F</b
+                          ><img loading="lazy" src="https://www.google.com/s2/favicons?domain=f5bot.com&amp;sz=128" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>F5Bot</b><small>Keyword alerts from Reddit and Hacker News</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                </ul>
+                <div class="df">
+                  <button type="button" class="nx">Next drill <span>→</span></button
+                  ><a href="/resources/?category=Signals">More in Signals</a>
+                </div>
+              </div>
+              <div class="dp" role="tabpanel" id="dp1" aria-labelledby="dt1" hidden>
+                <p class="k">Drill 2 of 5</p>
+                <h3>Find the accounts</h3>
+                <p class="wy">Work out which companies fit before looking for people.</p>
+                <ul>
+                  <li>
+                    <a href="https://www.youtube.com/watch?v=r42AFc9eQq8" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>H</b><img loading="lazy" src="https://i.ytimg.com/vi/r42AFc9eQq8/hqdefault.jpg" alt="" /><i class="play"
+                            >▶</i
+                          ></span
+                        ></span
+                      ><span class="tt"
+                        ><em>Watch</em><b>How to find companies using a certain technology</b
+                        ><small>Find companies by the tools they use</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>F</b><img loading="lazy" src="https://opengraph.githubassets.com/1/firecrawl/firecrawl" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>Firecrawl</b><small>Crawls and extracts web pages for agents</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://github.com/assafelovic/gpt-researcher" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>G</b
+                          ><img loading="lazy" src="https://opengraph.githubassets.com/1/assafelovic/gpt-researcher" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>Gpt-researcher</b><small>Agent that writes research reports</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                </ul>
+                <div class="df">
+                  <button type="button" class="nx">Next drill <span>→</span></button
+                  ><a href="/resources/?category=Research">More in Research</a>
+                </div>
+              </div>
+              <div class="dp" role="tabpanel" id="dp2" aria-labelledby="dt2" hidden>
+                <p class="k">Drill 3 of 5</p>
+                <h3>Enrich the data</h3>
+                <p class="wy">Fill the gaps, remove duplicates, then trust the list.</p>
+                <ul>
+                  <li>
+                    <a href="https://www.youtube.com/watch?v=6l8CThrSJEY" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>U</b><img loading="lazy" src="https://i.ytimg.com/vi/6l8CThrSJEY/hqdefault.jpg" alt="" /><i class="play"
+                            >▶</i
+                          ></span
+                        ></span
+                      ><span class="tt"
+                        ><em>Watch</em><b>Unlimited leads with a Clay enrichment waterfall</b
+                        ><small>Try data providers in turn; pay the next only for misses</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://www.clay.com/" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv tile"
+                          ><b>C</b
+                          ><img loading="lazy" src="https://www.google.com/s2/favicons?domain=clay.com&amp;sz=128" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>Clay</b><small>Enrichment tables for GTM teams</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://github.com/OpenRefine/OpenRefine" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>O</b
+                          ><img loading="lazy" src="https://opengraph.githubassets.com/1/OpenRefine/OpenRefine" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>OpenRefine</b><small>Cleans messy data</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                </ul>
+                <div class="df">
+                  <button type="button" class="nx">Next drill <span>→</span></button><a href="/resources/?category=Data">More in Data</a>
+                </div>
+              </div>
+              <div class="dp" role="tabpanel" id="dp3" aria-labelledby="dt3" hidden>
+                <p class="k">Drill 4 of 5</p>
+                <h3>Send with care</h3>
+                <p class="wy">Reach the inbox first. Good copy cannot help an email nobody sees.</p>
+                <ul>
+                  <li>
+                    <a href="https://www.youtube.com/watch?v=Byq1A___oK0" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>M</b><img loading="lazy" src="https://i.ytimg.com/vi/Byq1A___oK0/hqdefault.jpg" alt="" /><i class="play"
+                            >▶</i
+                          ></span
+                        ></span
+                      ><span class="tt"
+                        ><em>Watch</em><b>Mapping the enterprise B2B buying committee</b
+                        ><small>Find the problem owner, budget holder and blocker</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://mxtoolbox.com/" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv tile"
+                          ><b>M</b
+                          ><img
+                            loading="lazy"
+                            src="https://www.google.com/s2/favicons?domain=mxtoolbox.com&amp;sz=128"
+                            alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>MXToolbox</b><small>Checks DNS records</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://support.google.com/a/answer/81126?hl=en" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv tile"
+                          ><b>G</b
+                          ><img
+                            loading="lazy"
+                            src="https://www.google.com/s2/favicons?domain=support.google.com&amp;sz=128"
+                            alt="" /></span></span
+                      ><span class="tt"><em>Read</em><b>Google sender guidelines</b><small>Gmail requirements for senders</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                </ul>
+                <div class="df">
+                  <button type="button" class="nx">Next drill <span>→</span></button
+                  ><a href="/resources/?category=Outbound">More in Outbound</a>
+                </div>
+              </div>
+              <div class="dp" role="tabpanel" id="dp4" aria-labelledby="dt4" hidden>
+                <p class="k">Drill 5 of 5</p>
+                <h3>Read the result</h3>
+                <p class="wy">Count the replies that lead to meetings, then change one thing.</p>
+                <ul>
+                  <li>
+                    <a href="https://www.youtube.com/watch?v=0NKeDg1EF4U" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>T</b><img loading="lazy" src="https://i.ytimg.com/vi/0NKeDg1EF4U/hqdefault.jpg" alt="" /><i class="play"
+                            >▶</i
+                          ></span
+                        ></span
+                      ><span class="tt"
+                        ><em>Watch</em><b>The only 4 cold email metrics that matter</b
+                        ><small>Interest, against fit plus agreement to talk</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://github.com/twentyhq/twenty" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>T</b><img loading="lazy" src="https://opengraph.githubassets.com/1/twentyhq/twenty" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>Twenty</b><small>Open CRM</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://github.com/nocodb/nocodb" target="_blank" rel="noopener"
+                      ><span class="th"
+                        ><span class="pv"
+                          ><b>N</b><img loading="lazy" src="https://opengraph.githubassets.com/1/nocodb/nocodb" alt="" /></span></span
+                      ><span class="tt"><em>Try</em><b>Nocodb</b><small>Self-hosted Airtable alternative</small></span
+                      ><i>↗</i></a
+                    >
+                  </li>
+                </ul>
+                <div class="df">
+                  <button type="button" class="nx">Run it again <span>→</span></button><a href="/resources/?category=Data">More in Data</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="c allr">
+            <a class="btn" href="/resources/">All 81 resources <span>→</span></a>
+          </p>
+        </div>
+        <div class="sec">
+          <div class="hd rv c">
+            <p class="k">Starting eleven</p>
+            <h2>My stack in a 4-3-3</h2>
+            <p class="s">Tap a player to see the role</p>
+          </div>
+          <div class="pitch rv">
+            <svg viewBox="0 0 300 360" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M8 8H292V352H8zM8 180H292M80 8V58H220V8M80 352V302H220V352M118 8V26H182V8M118 352V334H182V352" />
+              <ellipse cx="150" cy="180" rx="42" ry="42" /></svg
+            ><button
+              type="button"
+              style="left: 50%; top: 90%"
+              data-r="Goalkeeper. CRM and lead routing: nothing gets past it"
+              aria-pressed="false"
+            >
+              <i
+                ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hubspot.svg); --c: #ff7a59"></s
+                ><u>1</u></i
+              >HubSpot</button
+            ><button type="button" style="left: 13%; top: 68%" data-r="Defence. Traffic and behaviour" aria-pressed="false">
+              <i
+                ><s
+                  class="lg"
+                  style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googleanalytics.svg); --c: #e37400"
+                ></s
+                ><u>2</u></i
+              >GA4</button
+            ><button type="button" style="left: 38%; top: 72%" data-r="Defence. Company technology and hiring signals" aria-pressed="false">
+              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=theirstack.com&amp;sz=128" alt="" data-f="T" /><u>4</u></i
+              >TheirStack</button
+            ><button type="button" style="left: 62%; top: 72%" data-r="Defence. Shows who is visiting the website" aria-pressed="false">
+              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=rb2b.com&amp;sz=128" alt="" data-f="R" /><u>5</u></i
+              >RB2B</button
+            ><button type="button" style="left: 87%; top: 68%" data-r="Defence. Search performance" aria-pressed="false">
+              <i
+                ><s
+                  class="lg"
+                  style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesearchconsole.svg); --c: #458cf5"
+                ></s
+                ><u>3</u></i
+              >Search Console</button
+            ><button
+              type="button"
+              style="left: 20%; top: 46%"
+              data-r="Midfield. Keeps data moving between tools and sales"
+              aria-pressed="false"
+            >
+              <i
+                ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesheets.svg); --c: #34a853"></s
+                ><u>8</u></i
+              >Google Sheets</button
+            ><button
+              type="button"
+              style="left: 50%; top: 50%"
+              data-r="Midfield. AI workflows and MCP: links the whole team"
+              aria-pressed="true"
+            >
+              <i
+                ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/claude.svg); --c: #d97757"></s
+                ><u>10</u></i
+              >Claude</button
+            ><button type="button" style="left: 80%; top: 46%" data-r="Midfield. Prospect data and enrichment" aria-pressed="false">
+              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=apollo.io&amp;sz=128" alt="" data-f="A" /><u>6</u></i
+              >Apollo</button
+            ><button type="button" style="left: 18%; top: 21%" data-r="Attack. Finds the right people in each account" aria-pressed="false">
+              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128" alt="" data-f="S" /><u>7</u></i
+              >Sales Nav</button
+            ><button type="button" style="left: 50%; top: 15%" data-r="Attack. Outbound email: takes the shots" aria-pressed="false">
+              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=instantly.ai&amp;sz=128" alt="" data-f="I" /><u>9</u></i
+              >Instantly</button
+            ><button type="button" style="left: 82%; top: 21%" data-r="Attack. Turns interest into conversations" aria-pressed="false">
+              <i
+                ><s
+                  class="lg"
+                  style="
+                    --c: #0e4a3c;
+                    --u: url(&quot;data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath fill-rule=%27evenodd%27 d=%27M4 3h16a2.500 2.500 0 0 1 2.500 2.500v13A2.500 2.500 0 0 1 20 21H4a2.500 2.500 0 0 1-2.500-2.500v-13A2.500 2.500 0 0 1 4 3zM4 9.500v9h16v-9zM4.200 5.300v2h2v-2zM7.700 5.300v2h2v-2z%27/%3E%3Cpath d=%27M6 11.500h6.500V16.500H6zM14.500 11.500H18v1.700h-3.500zM14.500 14.800H18v1.700h-3.500z%27/%3E%3C/svg%3E&quot;);
+                  "
+                ></s
+                ><u>11</u></i
+              >Website
+            </button>
+          </div>
+          <p class="role c" aria-live="polite"><b>Claude</b> Midfield. AI workflows and MCP: links the whole team</p>
+          <div class="bench">
+            <p class="k">On the bench</p>
+            <div>
+              <button type="button" data-r="Bench. Outbound sequences" aria-pressed="false">
+                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=lemlist.com&amp;sz=128" alt="" data-f="L" /></i
+                >Lemlist</button
+              ><button type="button" data-r="Bench. Google Postmaster Tools: email deliverability" aria-pressed="false">
+                <i><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gmail.svg); --c: #ea4335"></s></i
+                >Postmaster</button
+              ><button type="button" data-r="Bench. Website visitor intent" aria-pressed="false">
+                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=warmly.ai&amp;sz=128" alt="" data-f="W" /></i
+                >Warmly</button
+              ><button type="button" data-r="Bench. Contact enrichment" aria-pressed="false">
+                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=fullenrich.com&amp;sz=128" alt="" data-f="F" /></i
+                >FullEnrich</button
+              ><button type="button" data-r="Bench. Finds contact details" aria-pressed="false">
+                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=contactout.com&amp;sz=128" alt="" data-f="C" /></i
+                >ContactOut</button
+              ><button type="button" data-r="Bench. Sales calling" aria-pressed="false">
+                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=nooks.ai&amp;sz=128" alt="" data-f="N" /></i>Nooks</button
+              ><button type="button" data-r="Bench. Code and version control" aria-pressed="false">
+                <i><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/github.svg); --c: #181717"></s></i
+                >GitHub
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="sec">
+          <div class="hd rv c">
+            <p class="k">Dressing room</p>
+            <h2>The people who shaped my game</h2>
+            <p class="s">What I learnt from each of them</p>
+          </div>
+          <div class="folk">
+            <article class="flip fixed rv">
+              <div class="in">
+                <div class="side fr">
+                  <div class="who">
+                    <b class="av"
+                      >AV<img
+                        src="https://media.licdn.com/dms/image/v2/C5603AQEUSDqDQagbsA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1600149175571?e=2147483647&amp;v=beta&amp;t=Mti4dk6TahSvcJYjJQZ-I4TsJCnaVMIBI5NQv29kN7E"
+                        alt=""
+                        referrerpolicy="no-referrer"
+                        onerror="this.remove()"
+                    /></b>
+                    <div>
+                      <h3>Arvind Venkatesh</h3>
+                      <p class="s">Inbound, SquareShift</p>
+                    </div>
+                  </div>
+                  <p class="k">What I took from Arvind</p>
+                  <h4>Earn the attention first</h4>
+                  <p class="d">Good inbound is patient work. You earn the click long before anyone fills in a form.</p>
+                </div>
+              </div>
+            </article>
+            <article class="flip fixed rv">
+              <div class="in">
+                <div class="side fr">
+                  <div class="who">
+                    <b class="av">KR</b>
+                    <div>
+                      <h3>Karthik Raju</h3>
+                      <p class="s">Sales and Delivery, SquareShift</p>
+                    </div>
+                  </div>
+                  <p class="k">What I took from Karthik</p>
+                  <h4>Start with the account</h4>
+                  <p class="d">Outbound is not about volume. Pick the right account, have a real reason to write, then follow up.</p>
+                </div>
+              </div>
+            </article>
+            <article class="flip fixed rv">
+              <div class="in">
+                <div class="side fr">
+                  <div class="who">
+                    <b class="av"
+                      >JP<img
+                        src="https://media.licdn.com/dms/image/v2/D5603AQEgzYG8jGXT8w/profile-displayphoto-scale_200_200/B56aHgNZ0LKAAc-/0/1794762973222?e=2147483647&amp;v=beta&amp;t=S-ufcyqk6V0yqCpxqc5op4c-v0p8VTHR0aS6Yt8peDo"
+                        alt=""
+                        referrerpolicy="no-referrer"
+                        onerror="this.remove()"
+                    /></b>
+                    <div>
+                      <h3>Jithendra Prasad</h3>
+                      <p class="s">GTM engineer</p>
+                    </div>
+                  </div>
+                  <p class="k">What I took from Jithendra</p>
+                  <h4>Open doors for others</h4>
+                  <p class="d">He helped me find my way into GTM engineering. I want to do the same for the next person.</p>
+                </div>
+              </div>
+            </article>
+            <article class="flip fixed rv">
+              <div class="in">
+                <div class="side fr">
+                  <div class="who">
+                    <b class="av"
+                      >TM<img
+                        src="https://media.licdn.com/dms/image/v2/D5603AQHTpVfxHZPByw/profile-displayphoto-scale_200_200/B56Zmkjj8RI0AY-/0/1759402410728?e=2147483647&amp;v=beta&amp;t=7yraxBPAbMxQmS7r3wqgwy3yAq5QwN4GrfYRv3-DApc"
+                        alt=""
+                        referrerpolicy="no-referrer"
+                        onerror="this.remove()"
+                    /></b>
+                    <div>
+                      <h3>Thiru Moorthy</h3>
+                      <p class="s">Digital marketing expert, WNS</p>
+                    </div>
+                  </div>
+                  <p class="k">What I took from Thiru</p>
+                  <h4>Learn the fundamentals</h4>
+                  <p class="d">Channels keep changing. The reasons people search, click and buy change far less.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="close">
+          <div class="sec c">
+            <div class="cbx rv" id="contact">
+              <div class="cl">
+                <p class="k">Next fixture</p>
+                <h2>Ready for <span class="nb">kick-off?</span></h2>
+                <p class="s">Tell me about the pipeline you want to build. GTM systems, outbound, SEO or automation.</p>
+                <ul class="cd">
+                  <li><span>Email</span><a href="mailto:writetosaai@gmail.com">writetosaai@gmail.com</a></li>
+                  <li>
+                    <span>LinkedIn</span><a href="https://linkedin.com/in/saaiboopathy" target="_blank" rel="noopener">in/saaiboopathy</a>
+                  </li>
+                  <li><span>Based in</span>Bangalore, India</li>
+                </ul>
+              </div>
+              <form class="cf" action="https://formspree.io/f/mykqpwzw" method="POST">
+                <div class="two">
+                  <label>Name<input type="text" name="name" autocomplete="name" required /></label
+                  ><label>Email<input type="email" name="email" autocomplete="email" required /></label>
+                </div>
+                <label>Message<textarea name="message" rows="5" required></textarea></label
+                ><input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" /><button
+                  type="submit"
+                  class="btn"
+                >
+                  Send message <span>→</span>
+                </button>
+                <p class="fs" role="status"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="fw">
+        <div class="ftop">
+          <p class="fbig">Good systems<br /><i>win seasons.</i></p>
+          <nav aria-label="Footer">
+            <p class="k">Pages</p>
+            <a href="/">Home</a><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/resources/">Resources</a>
+          </nav>
+          <div>
+            <p class="k">Connect</p>
+            <a href="mailto:writetosaai@gmail.com">Email</a
+            ><a href="https://linkedin.com/in/saaiboopathy" target="_blank" rel="noopener">LinkedIn</a
+            ><a href="https://github.com/saaiboopathy" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <div>
+            <p class="k">Based in</p>
+            <p>Bangalore, India</p>
+            <p class="clk"></p>
+          </div>
+        </div>
+        <div class="fbot">
+          <p>© 2026 Saai Boopathy</p>
+          <p>The touchline cartoon is a parody, written by me.</p>
+          <button type="button" class="up">Back to top <span>↑</span></button>
+        </div>
+      </div>
+    </footer>
+    <div class="dock">
+      <nav aria-label="Main">
+        <a href="/" aria-current="page" aria-label="Home"
+          ><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z" /></svg><span>Home</span></a
+        ><a href="/about/" aria-label="About"
+          ><svg viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c1-5 4-7 8-7s7 2 8 7" /></svg
+          ><span>About</span></a
+        ><a href="/projects/" aria-label="Projects"
+          ><svg viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z" /></svg><span>Projects</span></a
+        ><a href="/resources/" aria-label="Resources"
+          ><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" /></svg><span>Resources</span></a
+        >
+      </nav>
+      <a class="hi" href="/#contact" aria-label="Kick off: contact Saai"
+        ><i class="ball"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.200"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M7 17L17 7M8.500 7H17v8.500" /></svg></i
+        ><span>Kick off</span></a
+      >
     </div>
-
-</body>
-
+    <aside class="coach">
+      <div class="note" id="note" aria-live="polite" hidden>
+        <button class="x" aria-label="Close note">×</button>
+        <p></p>
+      </div>
+      <button class="gaffer" aria-label="Team talk: tap for a note about Saai" aria-controls="note">
+        <span class="tip">"I'm Jose Mourinho."</span><img src="/assets/images/touchline-coach.webp" alt="" />
+      </button>
+    </aside>
+  </body>
 </html>

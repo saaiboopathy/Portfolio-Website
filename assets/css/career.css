@@ -1,0 +1,104 @@
+.chips {
+  font-family: Poppins, system-ui, sans-serif;
+}
+.dark-band {
+  --fg: #f7f9f9;
+  --mu: #a9bec6;
+  --line: #2e4550;
+  --bg: #182d37;
+  --soft: #182d37;
+  --acc: #46e08f;
+  color: var(--fg);
+  background: #0f2029;
+}
+.row,
+.job {
+  display: flex;
+  gap: 18px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+.row p {
+  color: var(--mu);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.chips em {
+  font-style: normal;
+  font-size: 13px;
+  background: var(--soft);
+  padding: 3px 12px;
+  border-radius: 99px;
+}
+.job ul {
+  list-style: disc;
+  padding-left: 18px;
+  color: var(--mu);
+  margin-top: 8px;
+}
+.job li {
+  margin: 4px 0;
+}
+.rw {
+  position: relative;
+}
+.rail {
+  position: absolute;
+  left: 25px;
+  top: 26px;
+  bottom: 60px;
+  width: 2px;
+  background: linear-gradient(#46e08f, #155355);
+  transform: scaleY(var(--p, 1));
+  transform-origin: top;
+}
+.row .logo {
+  position: relative;
+  transition: transform 0.3s;
+}
+.row:hover .logo {
+  transform: scale(1.1);
+}
+.row .logo,
+.job .logo {
+  width: 52px;
+  height: 60px;
+  border: 0;
+  border-radius: 0;
+  color: #04210f;
+  clip-path: path("M26 0C34 5 43 7 52 7V31C52 46 41 55 26 60C11 55 0 46 0 31V7C9 7 18 5 26 0Z");
+  background: #fff;
+}
+:root:not(.night) .job .logo {
+  background: #e1ebe9;
+}
+.row .logo .lg,
+.job .logo .lg {
+  width: 30px;
+  height: 32px;
+}
+.dark-band {
+  background: none !important;
+}
+:root:not(.night) .dark-band {
+  --fg: #122a36;
+  --mu: #3f5661;
+  --soft: #e1ebe9;
+  --line: #b9cfca;
+  --acc: #0a5c3e;
+  --bg: #f7f9f9;
+}
+:root:not(.night) .dark-band .row .logo,
+:root:not(.night) .job .logo {
+  background: #bcd3cc !important;
+}
+.dark-band .hd {
+  margin-bottom: 14px !important;
+}
+.dark-band .more {
+  margin-bottom: 26px;
+}

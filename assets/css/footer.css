@@ -1,0 +1,125 @@
+footer {
+  max-width: 760px;
+  margin: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+  margin-top: 30px;
+  color: var(--mu);
+  font-size: 14px;
+}
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 12px 0;
+  color: var(--fg);
+}
+footer {
+  padding-left: var(--g);
+  padding-right: var(--g);
+  border-color: var(--line);
+  margin-top: clamp(30px, 4vw, 56px);
+  max-width: none;
+  margin: clamp(30px, 4vw, 56px) 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  background: #03090db3;
+  font-size: 15px;
+}
+:root:not(.night) footer {
+  background: #ffffffa6;
+}
+.fw {
+  max-width: var(--w);
+  margin: auto;
+  padding: clamp(44px, 5.5vw, 76px) var(--g) 28px;
+}
+.ftop {
+  display: grid;
+  grid-template-columns: 2.1fr 1fr 1fr 1.1fr;
+  gap: 40px 32px;
+}
+.fbig {
+  font:
+    300 clamp(30px, 3.7vw, 46px)/1.14 Poppins,
+    sans-serif;
+  letter-spacing: -0.045em;
+  color: var(--fg);
+}
+footer nav {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+.ftop a {
+  display: block;
+  width: fit-content;
+  margin: 0;
+  padding: 5px 0;
+  color: var(--fg);
+}
+.ftop a:hover {
+  color: var(--acc);
+}
+.ftop .k {
+  margin: 0 0 12px;
+}
+.ftop div > p:not(.k) {
+  color: var(--fg);
+  padding: 5px 0;
+  margin: 0;
+}
+.ftop .clk {
+  color: var(--mu) !important;
+  font-variant-numeric: tabular-nums;
+}
+.fbot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  margin-top: clamp(40px, 5vw, 68px);
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  font-size: 13.5px;
+}
+.fbot p {
+  margin: 0;
+}
+.up {
+  border: 0;
+  background: none;
+  color: var(--fg);
+  font:
+    500 14px Poppins,
+    sans-serif;
+  cursor: pointer;
+  padding: 8px 0;
+}
+.up span {
+  display: inline-block;
+  transition: transform 0.3s;
+}
+.up:hover {
+  color: var(--acc);
+}
+.up:hover span {
+  transform: translateY(-4px);
+}
+@media (max-width: 860px) {
+  .ftop {
+    grid-template-columns: 1fr 1fr;
+  }
+  .fbig {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 560px) {
+  .fbot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
