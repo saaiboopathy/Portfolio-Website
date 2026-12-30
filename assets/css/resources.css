@@ -38,7 +38,7 @@
 .rf button:hover {
   border-color: #46e08f;
 }
-.rf [aria-pressed="true"] {
+.rf [aria-pressed='true'] {
   background: #46e08f;
   border-color: #46e08f;
   color: #04210f;
@@ -174,7 +174,7 @@
   color: var(--mu);
 }
 .rc .wo::before {
-  content: "Note: ";
+  content: 'Note: ';
   color: var(--acc);
 }
 .ra {
@@ -218,7 +218,7 @@
   stroke-linejoin: round;
 }
 .ra .ok::after {
-  content: "Copied";
+  content: 'Copied';
   position: absolute;
   bottom: calc(100% + 6px);
   font:

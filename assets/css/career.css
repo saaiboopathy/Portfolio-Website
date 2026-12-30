@@ -70,7 +70,7 @@
   border: 0;
   border-radius: 0;
   color: #04210f;
-  clip-path: path("M26 0C34 5 43 7 52 7V31C52 46 41 55 26 60C11 55 0 46 0 31V7C9 7 18 5 26 0Z");
+  clip-path: path('M26 0C34 5 43 7 52 7V31C52 46 41 55 26 60C11 55 0 46 0 31V7C9 7 18 5 26 0Z');
   background: #fff;
 }
 :root:not(.night) .job .logo {

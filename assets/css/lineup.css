@@ -45,7 +45,7 @@
   transition: 0.25s;
 }
 .pitch button:hover i,
-.pitch [aria-pressed="true"] i {
+.pitch [aria-pressed='true'] i {
   background: #46e08f;
   color: #04210f;
   transform: scale(1.14);
@@ -77,12 +77,12 @@
   text-decoration: none;
 }
 .pitch button:hover i,
-.pitch [aria-pressed="true"] i {
+.pitch [aria-pressed='true'] i {
   background: #fff;
   border-color: #46e08f;
   box-shadow: 0 0 0 4px #46e08f55;
 }
-.pitch [aria-pressed="true"] u {
+.pitch [aria-pressed='true'] u {
   background: #46e08f;
   color: #04210f;
 }
@@ -123,6 +123,6 @@
   color: #122a36;
   font-style: normal;
 }
-.bench [aria-pressed="true"] {
+.bench [aria-pressed='true'] {
   border-color: #46e08f;
 }

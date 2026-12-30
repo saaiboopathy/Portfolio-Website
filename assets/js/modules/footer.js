@@ -10,5 +10,6 @@ export function initFooter() {
         }).format(new Date()) + ' IST');
   f();
   setInterval(f, 2e4);
-  document.querySelector('.up').onclick = () => scrollTo({ top: 0, behavior: still ? 'instant' : 'smooth' });
+  document.querySelector('.up').onclick = () =>
+    scrollTo({ top: 0, behavior: still ? 'instant' : 'smooth' });
 }

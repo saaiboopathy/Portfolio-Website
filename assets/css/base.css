@@ -146,16 +146,6 @@ h3 {
     opacity: 0;
   }
 }
-@keyframes po {
-  from {
-    transform: scale(0);
-  }
-}
-@keyframes gr {
-  from {
-    transform: scaleX(0);
-  }
-}
 .view {
   animation: vi 0.5s both;
 }

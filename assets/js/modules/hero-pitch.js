@@ -1,5 +1,5 @@
 import { still } from './utils.js';
-// Dark pitch with a floodlit layer that the cursor or a finger uncovers.
+// The upright pitch: the ball leaves a lit trail on the grass.
 export function initHeroPitch() {
   if (!document.getElementById('pipe')) return;
   const c = document.getElementById('pipe'),
@@ -11,7 +11,7 @@ export function initHeroPitch() {
   /* u: own goal 0 to opposite goal 1, v: touchline -1 to 1 */
   const XY = (u, v) =>
     V
-      ? [W / 2 + v * (W / 2 - M), H - M - 8 - u * (H - 2 * M - 16)]
+      ? [W / 2 + v * (W / 2 - M), M + 8 + u * (H - M - 8 - 58)]
       : [M + 8 + u * (W - 2 * M - 16), H / 2 + v * (H / 2 - M)];
   function line(...q) {
     x.beginPath();
@@ -51,7 +51,7 @@ export function initHeroPitch() {
     const g0 = XY(1, -0.14),
       g1 = XY(1, 0.14),
       dx = V ? 0 : 9,
-      dy = V ? -9 : 0;
+      dy = 0;
     x.beginPath();
     x.moveTo(...g0);
     x.lineTo(g0[0] + dx, g0[1] + dy);
@@ -75,13 +75,16 @@ export function initHeroPitch() {
     mask.width = Math.ceil(W / 3);
     mask.height = Math.ceil(H / 3);
     const n = night.getContext('2d');
-    stripes(n, '#071a16', '#081f1a');
-    const g = n.createRadialGradient(W / 2, H * 0.4, 0, W / 2, H * 0.4, Math.max(W, H) * 0.6);
-    g.addColorStop(0, '#04100e88');
-    g.addColorStop(1, '#04100e00');
-    n.fillStyle = g;
-    n.fillRect(0, 0, W, H);
-    marks(n, '#F7F9F926', 1.4, '#F7F9F933');
+    const nt = document.documentElement.classList.contains('night');
+    nt ? stripes(n, '#09261d', '#0b2e22') : stripes(n, '#e0f1e7', '#d3eadd');
+    if (nt) {
+      const g = n.createRadialGradient(W / 2, H * 0.4, 0, W / 2, H * 0.4, Math.max(W, H) * 0.6);
+      g.addColorStop(0, '#04100e88');
+      g.addColorStop(1, '#04100e00');
+      n.fillStyle = g;
+      n.fillRect(0, 0, W, H);
+    }
+    marks(n, nt ? '#F7F9F94d' : '#0E4A3C70', 1.6, nt ? '#F7F9F966' : '#0E4A3C80');
     const l = lit.getContext('2d');
     stripes(l, '#175a36', '#1d693f');
     let sd = 7;
@@ -118,6 +121,7 @@ export function initHeroPitch() {
     const mh = (c.closest('.hero').querySelector('.mid') || c).getBoundingClientRect(),
       hh = c.getBoundingClientRect(),
       cy = mh.top - hh.top + mh.height * 0.45;
+    if (!c.closest('.hero').querySelector('.mid')) return;
     l.save();
     l.translate(W / 2, cy);
     l.scale(1, (mh.height * 0.62) / (W * 0.36));
@@ -248,13 +252,23 @@ export function initHeroPitch() {
     z.addEventListener('pointerup', (e) => {
       if (e.pointerType !== 'mouse') off();
     });
-    if (!still)
-      setTimeout(() => {
-        if (!hold && W && scrollY < 200) {
-          sweep = performance.now();
-          kick();
+    window.pitchDrop = (a, b) => {
+      if (W) {
+        drop(a, b, 0.85);
+        kick();
+      }
+    };
+    let tn = document.documentElement.classList.contains('night');
+    new MutationObserver(() => {
+      const n = document.documentElement.classList.contains('night');
+      if (n !== tn) {
+        tn = n;
+        if (W) {
+          layers();
+          paint(performance.now());
         }
-      }, 900);
+      }
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
   }
   function size() {
     if (!c.clientWidth) return;
@@ -272,5 +286,7 @@ export function initHeroPitch() {
     paint(performance.now());
   }
   size();
-  'ResizeObserver' in window ? new ResizeObserver(size).observe(c) : addEventListener('resize', size);
+  'ResizeObserver' in window
+    ? new ResizeObserver(size).observe(c)
+    : addEventListener('resize', size);
 }

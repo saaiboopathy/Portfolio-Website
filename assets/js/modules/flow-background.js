@@ -11,7 +11,8 @@ float dp=.055+.05*abs(d);f1=vec3(met(d-dp,Y,g,0.),met(d,Y,g,0.),met(d+dp,Y,g,0.)
 float x2=-A*1.12*sin(Y*.93+1.9)+.12*sin(Y*2.1-t*.14),d2=(X-x2)/.52;f2=vec3(met(d2-.05,Y*1.1,g,2.6),met(d2,Y*1.1,g,2.6),met(d2+.09,Y*1.1,g,2.6))*.42;
 float col=smoothstep(720.,545.,abs(c.x-R.x*.5)),q=mix(1.,.80,col);vec3 o;
 if(L<.5){vec3 F=f1+f2*.8;o=vec3(.010,.028,.040);vec3 r=vec3(.42,.88,.60)*F.r*.42+vec3(.06,.62,.40)*F.g*.50+vec3(.05,.27,.44)*F.b*.72;o+=r*q*.62;float lu=dot(o,vec3(.2126,.7152,.0722)),cp=mix(1.3,.235,col);o*=cp*(1.-exp(-lu/cp*1.15))/max(lu,.001);}
-else{vec3 F=(f1+f2*.8)*mix(1.,.76,col);o=vec3(.963,.978,.972);o*=mix(vec3(1.),vec3(.72,.93,.83),clamp(F.r*.62,0.,1.));o*=mix(vec3(1.),vec3(.66,.90,.80),clamp(F.g*.50,0.,1.));o*=mix(vec3(1.),vec3(.72,.85,.93),clamp(F.b*.66,0.,1.));o+=vec3(.16)*pow(clamp(f1.g,0.,1.),4.);}
+else{/* bright mode: satin, shaped by soft shadow instead of glow */vec3 F=f1+f2*.7;float k=mix(1.,.72,col),sl=clamp((F.r-F.b)*1.9,-1.,1.),up=max(sl,0.),dn=max(-sl,0.);o=vec3(.968,.977,.973);
+o=mix(o,vec3(.870,.922,.896),clamp(F.g*.62,0.,1.)*k);o=mix(o,vec3(.560,.705,.640),smoothstep(0.,1.,dn)*.60*k);o=mix(o,vec3(.997,.999,.998),smoothstep(0.,.8,up)*.85);}
 o+=(h(gl_FragCoord.xy*.7+fract(t))-.5)*.014;gl_FragColor=vec4(o,1.);}`;
 // One continuous metal ribbon behind every page. Falls back to a flat colour without WebGL.
 export function initFlowBackground() {
@@ -58,7 +59,7 @@ export function initFlowBackground() {
         g.uniform1f(uT, t);
         g.uniform1f(uL, document.documentElement.classList.contains('night') ? 0 : 1);
         g.uniform1f(uO, sy * (still ? 1 : 0.62));
-        g.drawArrays(g.TRIANGLES, 0, 3);
+        document.documentElement.classList.contains('studio') || g.drawArrays(g.TRIANGLES, 0, 3);
       };
       const size = () => {
         const nw = innerWidth,

@@ -44,6 +44,7 @@
         "sameAs": ["https://linkedin.com/in/saaiboopathy", "https://github.com/saaiboopathy"]
       }
     </script>
+    <link rel="modulepreload" href="/assets/js/vendor/hero-kick.min.js" />
     <script type="module" src="/assets/js/main.js"></script>
   </head>
   <body>
@@ -53,126 +54,232 @@
     </header>
     <main>
       <div class="view" data-view="home">
-        <div class="hero">
-          <canvas id="pipe" aria-hidden="true"></canvas>
-          <div class="mid">
-            <h1 class="words">
-              <span>I'm</span> <span>Saai,</span><br /><i><span>a</span> <span>GTM</span> <span>engineer</span></i>
-            </h1>
-            <p class="rv">I build revenue systems that turn scattered data and outreach into qualified pipeline</p>
-            <a class="btn" href="/projects/">See the work <span>→</span></a>
+        <div class="kick" id="kick">
+          <canvas class="kcv" aria-hidden="true"></canvas>
+          <div class="ia">
+            <div class="hold">
+              <div class="pos">
+                <div class="mid">
+                  <h1 class="words">
+                    <span>I'm</span> <span>Saai,</span><br /><i
+                      ><span>a</span> <span>GTM</span> <span>engineer</span></i
+                    >
+                  </h1>
+                  <p class="rv">
+                    I build revenue systems that turn scattered data and outreach into qualified pipeline
+                  </p>
+                  <a class="btn" href="/projects/">See the work <span>→</span></a>
+                </div>
+              </div>
+              <div class="kui">
+                <p class="kwho" data-k=".03,.12">Saai Boopathy<span>GTM engineer, Bangalore</span></p>
+                <p class="cue8" data-k=".03,.12"><span>Scroll to strike</span><i></i></p>
+                <button type="button" class="skip" data-k=".5,.6">Skip intro</button>
+              </div>
+            </div>
+            <div class="run"></div>
           </div>
-          <ol class="moves">
-            <li>
-              <div class="mk">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <ellipse cx="10" cy="5.5" rx="6.5" ry="2.8" />
-                  <path
-                    d="M3.500 5.500v11c0 1.600 2.900 2.800 6.500 2.800M3.500 11c0 1.600 2.900 2.800 6.500 2.800 1 0 2-.1 2.900-.3M16.500 5.500v4"
-                  />
-                  <path d="M18 13v8M14 17h8" />
-                </svg>
+          <section class="br">
+            <p class="k">My philosophy</p>
+            <blockquote>
+              <span class="w">A</span> <span class="w">marketer</span> <span class="w">who</span>
+              <span class="w">can</span> <span class="w">speak</span> <span class="w">to</span>
+              <span class="w">engineers,</span> <span class="w">build</span> <span class="w">with</span>
+              <span class="w">systems,</span> <span class="w">and</span> <span class="w">still</span>
+              <span class="w">write</span> <span class="w">for</span>
+              <span class="nb"><span class="w">humans</span><i class="dot"></i><span class="sr">.</span></span>
+            </blockquote>
+          </section>
+          <section class="vp" aria-label="How I build pipeline">
+            <div class="vpw">
+              <div class="hero">
+                <canvas id="pipe" aria-hidden="true"></canvas
+                ><svg class="way" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path /></svg
+                ><svg class="way trk" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path /></svg
+                ><svg class="net" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path /></svg>
+                <div class="bsh"></div>
               </div>
-              <div class="tx">
-                <p class="z">Build-up</p>
-                <h3>Enrich</h3>
-                <p>Find the right accounts and clean the data</p>
-                <div class="tl" aria-label="Tools: TheirStack, Apollo">
-                  <i><img class="lg" src="https://www.google.com/s2/favicons?domain=theirstack.com&amp;sz=128" alt="" data-f="T" /></i
-                  ><i><img class="lg" src="https://www.google.com/s2/favicons?domain=apollo.io&amp;sz=128" alt="" data-f="A" /></i>
-                </div>
-              </div>
-            </li>
-            <li>
-              <div class="mk">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <circle cx="5" cy="12" r="2.600" />
-                  <circle cx="19" cy="5" r="2.600" />
-                  <circle cx="19" cy="12" r="2.600" />
-                  <circle cx="19" cy="19" r="2.600" />
-                  <path d="M7.600 12h8.800M7 10.300C11 9 11 5 16.400 5M7 13.700C11 15 11 19 16.400 19" />
-                </svg>
-              </div>
-              <div class="tx">
-                <p class="z">Midfield</p>
-                <h3>Orchestrate</h3>
-                <p>Score, route and time every lead</p>
-                <div class="tl" aria-label="Tools: HubSpot, Google Sheets, Claude">
-                  <i
-                    ><s
-                      class="lg"
-                      style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hubspot.svg); --c: #ff7a59"
-                    ></s></i
-                  ><i
-                    ><s
-                      class="lg"
-                      style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesheets.svg); --c: #34a853"
-                    ></s></i
-                  ><i
-                    ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/claude.svg); --c: #d97757"></s
-                  ></i>
-                </div>
-              </div>
-            </li>
-            <li>
-              <div class="mk">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M21.500 2.500L10.500 13.500M21.500 2.500l-6.800 19-4.200-8-8-4.200z" />
-                </svg>
-              </div>
-              <div class="tx">
-                <p class="z">Attack</p>
-                <h3>Reach out</h3>
-                <p>Start conversations that become pipeline</p>
-                <div class="tl" aria-label="Tools: Instantly, LinkedIn">
-                  <i><img class="lg" src="https://www.google.com/s2/favicons?domain=instantly.ai&amp;sz=128" alt="" data-f="I" /></i
-                  ><i><img class="lg" src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128" alt="" data-f="L" /></i>
-                </div>
-              </div>
-            </li>
-          </ol>
+              <ol class="tac">
+                <li>
+                  <h3>Build-up <em>(Enrich)</em></h3>
+                  <p>Find the right accounts and clean the data</p>
+                  <div class="tl" aria-label="Tools: TheirStack, Apollo">
+                    <i
+                      ><img
+                        class="lg"
+                        src="https://www.google.com/s2/favicons?domain=theirstack.com&amp;sz=128"
+                        alt=""
+                        data-f="T" /></i
+                    ><i
+                      ><img
+                        class="lg"
+                        src="https://www.google.com/s2/favicons?domain=apollo.io&amp;sz=128"
+                        alt=""
+                        data-f="A"
+                    /></i>
+                  </div>
+                </li>
+                <li>
+                  <h3>Orchestrate <em>(Score and route)</em></h3>
+                  <p>Decide who gets which lead, and when</p>
+                  <div class="tl" aria-label="Tools: HubSpot, Google Sheets, Claude">
+                    <i
+                      ><s
+                        class="lg"
+                        style="
+                          --u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hubspot.svg);
+                          --c: #ff7a59;
+                        "
+                      ></s></i
+                    ><i
+                      ><s
+                        class="lg"
+                        style="
+                          --u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesheets.svg);
+                          --c: #34a853;
+                        "
+                      ></s></i
+                    ><i
+                      ><s
+                        class="lg"
+                        style="
+                          --u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/claude.svg);
+                          --c: #d97757;
+                        "
+                      ></s
+                    ></i>
+                  </div>
+                </li>
+                <li>
+                  <h3>Attack <em>(Reach out)</em></h3>
+                  <p>Start conversations that become pipeline</p>
+                  <div class="tl" aria-label="Tools: Instantly, LinkedIn">
+                    <i
+                      ><img
+                        class="lg"
+                        src="https://www.google.com/s2/favicons?domain=instantly.ai&amp;sz=128"
+                        alt=""
+                        data-f="I" /></i
+                    ><i
+                      ><img
+                        class="lg"
+                        src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                        alt=""
+                        data-f="L"
+                    /></i>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </section>
         </div>
         <div class="nums">
           <div><b data-n="700" data-s="K+">700K+</b>search impressions</div>
           <div><b data-n="2" data-s="x">2x</b>organic traffic</div>
           <div><b data-n="540" data-s="+">540+</b>event registrations</div>
         </div>
-        <div class="sec split">
-          <div class="a1">
+        <div class="sec ab">
+          <div class="abt">
             <div class="hd rv">
               <p class="k">About</p>
               <h2>The short version</h2>
             </div>
+            <p class="say rv">I am a <u>systems thinker</u> with a <u>marketer's heart</u></p>
             <p class="lead rv">
-              I started in Computer Science, then took an MBA in Marketing. I am a <mark>systems thinker with a marketer's heart</mark>, and
-              I now build <mark>the machinery behind go-to-market</mark>.
+              I started in Computer Science, then took an MBA in Marketing. I now build
+              <mark>the machinery behind go-to-market</mark>.
             </p>
-            <a class="btn" href="/about/">Read my story <span>→</span></a>
-          </div>
-          <figure class="photo a2 rv">
-            <img src="/assets/images/saai-boopathy.jpg" alt="Saai Boopathy in a red T-shirt, smiling" />
-            <figcaption>Saai Boopathy <small>Bangalore</small></figcaption>
-          </figure>
-          <div class="a3 rv">
-            <p class="k">Contact</p>
-            <div class="soc">
-              <a href="mailto:writetosaai@gmail.com"><i>@</i>Email</a
-              ><a href="https://linkedin.com/in/saaiboopathy"
-                ><i><img class="lg" src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128" alt="" data-f="L" /></i
-                >LinkedIn</a
-              ><a href="https://github.com/saaiboopathy"
-                ><i><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/github.svg); --c: #181717"></s></i
-                >GitHub</a
-              >
+            <div class="abl rv">
+              <a class="btn" href="/about/">Read my story <span>→</span></a>
+              <div class="soc">
+                <a href="mailto:writetosaai@gmail.com"><i>@</i>Email</a
+                ><a href="https://linkedin.com/in/saaiboopathy"
+                  ><i
+                    ><img
+                      class="lg"
+                      src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                      alt=""
+                      data-f="L" /></i
+                  >LinkedIn</a
+                ><a href="https://github.com/saaiboopathy"
+                  ><i
+                    ><s
+                      class="lg"
+                      style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/github.svg); --c: #181717"
+                    ></s></i
+                  >GitHub</a
+                >
+              </div>
             </div>
           </div>
+          <figure class="cut rv" role="img" aria-label="Saai Boopathy folds his arms and looks at the camera">
+            <svg class="sb" viewBox="0 0 700 730" aria-hidden="true">
+              <defs>
+                <mask id="msb" maskUnits="userSpaceOnUse" x="-40" y="-40" width="800" height="840">
+                  <path
+                    class="drsb"
+                    d="M668.0 84.0L652.4 95.5L637.5 107.1L622.7 118.8L607.9 130.4L592.5 141.9L576.4 153.4L559.0 164.8L540.0 176.0L519.3 187.2L497.1 198.3L473.7 209.5L449.5 220.5L424.7 231.3L399.7 241.9L374.7 252.2L350.0 262.0L324.9 271.2L298.6 279.7L271.8 287.7L245.0 295.5L218.8 303.4L193.9 311.6L170.8 320.4L150.0 330.0L131.2 340.3L113.5 351.0L97.2 362.1L82.4 373.6L69.1 385.6L57.5 397.9L47.8 410.7L40.0 424.0L34.1 438.1L30.0 453.1L27.6 468.8L27.0 484.8L28.1 500.8L31.0 516.5L35.6 531.7L42.0 546.0L50.5 559.8L61.1 573.6"
+                    pathLength="1"
+                    fill="none"
+                    stroke="#fff"
+                    stroke-width="130"
+                  />
+                </mask>
+              </defs>
+              <radialGradient id="gl">
+                <stop offset="0" class="g0" />
+                <stop offset="1" class="g1" />
+              </radialGradient>
+              <ellipse cx="372" cy="250" rx="330" ry="300" fill="url(#gl)" />
+              <g mask="url(#msb)">
+                <image class="dk" width="700" height="730" href="/assets/images/ribbon-back-dark.webp" />
+                <image class="lt" width="700" height="730" href="/assets/images/ribbon-back-light.webp" />
+              </g></svg
+            ><svg class="hd" width="0" height="0" aria-hidden="true">
+              <clipPath id="hold" clipPathUnits="objectBoundingBox">
+                <path
+                  transform="scale(0.0014286 0.0013699)"
+                  d="M-20 -40L740 -40L740 276L676.0 276.0L675.9 281.1L675.8 286.1L675.8 291.2L675.8 296.2L675.9 301.3L675.9 306.3L676.0 311.3L676.1 316.4L676.3 321.4L676.4 326.4L676.4 331.5L676.5 336.5L676.5 341.5L676.5 346.6L676.4 351.7L676.3 356.7L676.1 361.8L675.8 366.9L675.4 372.1L675.0 377.2L674.4 382.4L673.7 387.6L672.9 392.8L672.0 398.0L671.0 403.3L670.0 408.6L668.9 414.0L667.8 419.4L666.7 424.9L665.5 430.4L664.3 435.9L663.0 441.4L661.6 447.0L660.1 452.5L658.6 458.1L657.0 463.6L655.3 469.2L653.5 474.7L651.5 480.2L649.5 485.7L647.3 491.2L645.0 496.6L642.6 502.0L640.0 507.3L637.2 512.6L634.3 517.8L631.2 522.9L628.0 528.0L624.6 533.1L621.1 538.2L617.4 543.4L613.6 548.5L609.6 553.7L605.5 559.0L601.3 564.2L597.0 569.3L592.5 574.5L587.9 579.6L583.2 584.6L578.4 589.6L573.4 594.5L568.4 599.3L563.2 604.1L557.9 608.7L552.5 613.1L547.0 617.5L541.5 621.7L535.8 625.7L530.0 629.6L524.1 633.2L518.1 636.7L512.0 640.0L505.8 643.1L499.3 646.1L492.7 649.0L485.9 651.7L479.0 654.3L471.9 656.8L464.6 659.2L457.3 661.5L449.8 663.6L442.2 665.6L434.6 667.5L426.9 669.2L419.1 670.9L411.3 672.4L403.5 673.7L395.6 675.0L387.8 676.1L380.0 677.0L372.1 677.9L364.4 678.6L356.7 679.1L349.0 679.6L341.5 679.8L334.0 680.0L326.5 680.0L319.0 679.9L311.3 679.6L303.6 679.1L295.8 678.5L288.0 677.8L280.2 676.9L272.3 675.9L264.4 674.8L256.6 673.5L248.8 672.1L241.0 670.6L233.3 669.0L225.6 667.2L218.1 665.4L210.6 663.4L203.2 661.3L196.0 659.1L188.9 656.9L182.0 654.5L175.2 652.0L168.6 649.4L162.2 646.7L156.0 644.0L149.9 641.1L143.9 638.1L137.9 634.9L132.0 631.5L126.1 628.0L120.4 624.4L114.7 620.7L109.1 616.8L103.6 612.8L98.3 608.8L93.1 604.6L88.0 600.4L83.1 596.1L78.3 591.7L73.7 587.2L69.3 582.7L65.1 578.2L61.1 573.6L57.3 569.0L53.8 564.4L50.5 559.8L47.4 555.2L44.6 550.6L42.0 546.0L-20 540Z"
+                />
+              </clipPath>
+            </svg>
+            <div class="fg">
+              <img
+                src="/assets/images/saai-cut-out-start.webp"
+                data-end="/assets/images/saai-cut-out-end.webp"
+                alt=""
+                decoding="async"
+              /><canvas aria-hidden="true"></canvas>
+            </div>
+            <svg class="sf" viewBox="0 0 700 730" aria-hidden="true">
+              <defs>
+                <mask id="msf" maskUnits="userSpaceOnUse" x="-40" y="-40" width="800" height="840">
+                  <path
+                    class="drsf"
+                    d="M42.0 546.0L50.5 559.8L61.1 573.6L73.7 587.2L88.0 600.4L103.6 612.8L120.4 624.4L137.9 634.9L156.0 644.0L175.2 652.0L196.0 659.1L218.1 665.4L241.0 670.6L264.4 674.8L288.0 677.8L311.3 679.6L334.0 680.0L356.7 679.1L380.0 677.0L403.5 673.7L426.9 669.2L449.8 663.6L471.9 656.8L492.7 649.0L512.0 640.0L530.0 629.6L547.0 617.5L563.2 604.1L578.4 589.6L592.5 574.5L605.5 559.0L617.4 543.4L628.0 528.0L637.2 512.6L645.0 496.6L651.5 480.2L657.0 463.6L661.6 447.0L665.5 430.4L668.9 414.0L672.0 398.0L674.4 382.4L675.8 366.9L676.4 351.7L676.5 336.5L676.3 321.4L675.9 306.3L675.8 291.2L676.0 276.0"
+                    pathLength="1"
+                    fill="none"
+                    stroke="#fff"
+                    stroke-width="130"
+                  />
+                </mask>
+              </defs>
+              <g mask="url(#msf)">
+                <image class="dk" width="700" height="730" href="/assets/images/ribbon-front-dark.webp" />
+                <image class="lt" width="700" height="730" href="/assets/images/ribbon-front-light.webp" />
+              </g></svg
+            ><span class="bl"
+              ><img class="dk" src="/assets/images/ball-dark.webp" alt="" /><img
+                class="lt"
+                src="/assets/images/ball-light.webp"
+                alt="" /></span
+            ><video muted playsinline preload="auto" aria-hidden="true" src="/assets/video/saai-cut-out.mp4"></video
+            ><button type="button" class="rp" aria-label="Play the clip again">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4h4" /></svg>
+            </button>
+          </figure>
         </div>
-        <div class="phil">
-          <div class="sec c rv">
-            <p class="k">My philosophy</p>
-            <blockquote>A marketer who can speak to engineers, build with systems, and still write for humans.</blockquote>
-          </div>
-        </div>
+
         <div class="dark-band">
           <div class="sec">
             <div class="hd rv">
@@ -185,17 +292,27 @@
               <u class="rail"></u
               ><a class="row rv" href="/about/"
                 ><i class="logo"
-                  ><img class="lg" src="https://www.google.com/s2/favicons?domain=codilar.com&amp;sz=128" alt="" data-f="C"
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=codilar.com&amp;sz=128"
+                    alt=""
+                    data-f="C"
                 /></i>
                 <div>
                   <h3>Codilar Technologies</h3>
                   <p>Aug 2026 to Nov 2026</p>
                   <p>GTM Engineer</p>
-                  <div class="chips"><em>RevOps</em><em>Lead scoring</em><em>Apollo</em><em>Instantly</em><em>MCP</em></div>
+                  <div class="chips">
+                    <em>RevOps</em><em>Lead scoring</em><em>Apollo</em><em>Instantly</em><em>MCP</em>
+                  </div>
                 </div></a
               ><a class="row rv" href="/about/"
                 ><i class="logo"
-                  ><img class="lg" src="https://www.google.com/s2/favicons?domain=squareshift.co&amp;sz=128" alt="" data-f="S"
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=squareshift.co&amp;sz=128"
+                    alt=""
+                    data-f="S"
                 /></i>
                 <div>
                   <h3>SquareShift</h3>
@@ -205,7 +322,11 @@
                 </div></a
               ><a class="row rv" href="/about/"
                 ><i class="logo"
-                  ><img class="lg" src="https://www.google.com/s2/favicons?domain=autoprint.net&amp;sz=128" alt="" data-f="A"
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=autoprint.net&amp;sz=128"
+                    alt=""
+                    data-f="A"
                 /></i>
                 <div>
                   <h3>Autoprint Machinery Manufacturers</h3>
@@ -221,109 +342,134 @@
           <div class="hd rv c">
             <p class="k">Match reports</p>
             <h2>Systems I have built</h2>
+            <p class="s">The tools are private. Ask for access and I will walk you through one</p>
           </div>
-          <div class="tabs" role="tablist">
-            <button role="tab" aria-selected="true">SEO engine</button><button role="tab" aria-selected="false">Audit campaigns</button
-            ><button role="tab" aria-selected="false">Partner events</button><button role="tab" aria-selected="false">Lead scoring</button
-            ><button role="tab" aria-selected="false">Prospect data</button>
-          </div>
-          <div class="card panel">
-            <h3>SEO engine</h3>
-            <p>An inbound acquisition channel, built from nothing</p>
-            <a class="more" href="/projects/">How I did it →</a
-            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <path class="g" d="M30 140H290M30 100H290M30 60H290" />
-              <path class="draw" pathLength="1" d="M30 138C90 134 110 122 150 108S220 84 285 34" />
-              <circle class="pop hot" style="animation-delay: 1.3s" cx="285" cy="34" r="8" />
-            </svg>
-          </div>
-          <div class="card panel" hidden>
-            <h3>Audit campaigns</h3>
-            <p>A useful reason to reopen a conversation</p>
-            <a class="more" href="/projects/">How I did it →</a
-            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <rect class="b" x="50" y="26" width="220" height="32" rx="10" />
-              <path class="g" d="M100 42h120" />
-              <path class="draw" pathLength="1" style="animation-delay: 0.4s" d="M66 42l6 6 12-13" />
-              <rect class="b" x="50" y="68" width="220" height="32" rx="10" />
-              <path class="g" d="M100 84h98" />
-              <path class="draw" pathLength="1" style="animation-delay: 0.8s" d="M66 84l6 6 12-13" />
-              <rect class="b" x="50" y="110" width="220" height="32" rx="10" />
-              <path class="g" d="M100 126h76" />
-              <path class="draw" pathLength="1" style="animation-delay: 1.2000000000000002s" d="M66 126l6 6 12-13" />
-            </svg>
-          </div>
-          <div class="card panel" hidden>
-            <h3>Partner events</h3>
-            <p>Filling rooms for AI and analytics events</p>
-            <a class="more" href="/projects/">How I did it →</a
-            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <rect class="hotf" x="110" y="22" width="100" height="10" rx="5" />
-              <circle class="pop" style="animation-delay: 0s" cx="58" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.09s" cx="87" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.18s" cx="116" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.27s" cx="145" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.36s" cx="174" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.45s" cx="203" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.54s" cx="232" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.63s" cx="261" cy="62" r="8" />
-              <circle class="pop" style="animation-delay: 0.09s" cx="58" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.18s" cx="87" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.27s" cx="116" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.36s" cx="145" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.45s" cx="174" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.54s" cx="203" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.63s" cx="232" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.72s" cx="261" cy="90" r="8" />
-              <circle class="pop" style="animation-delay: 0.18s" cx="58" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.27s" cx="87" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.36s" cx="116" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.45s" cx="145" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.54s" cx="174" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.63s" cx="203" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.72s" cx="232" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.81s" cx="261" cy="118" r="8" />
-              <circle class="pop" style="animation-delay: 0.27s" cx="58" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.36s" cx="87" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.45s" cx="116" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.54s" cx="145" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.63s" cx="174" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.72s" cx="203" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.81s" cx="232" cy="146" r="8" />
-              <circle class="pop" style="animation-delay: 0.9s" cx="261" cy="146" r="8" />
-            </svg>
-          </div>
-          <div class="card panel" hidden>
-            <h3>Lead scoring</h3>
-            <p>Deciding which leads deserve time first</p>
-            <a class="more" href="/projects/">How I did it →</a
-            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <rect class="b" x="50" y="24" width="220" height="18" rx="9" />
-              <rect class="grow hotf" style="animation-delay: 0s" x="50" y="24" width="205" height="18" rx="9" />
-              <rect class="b" x="50" y="56" width="220" height="18" rx="9" />
-              <rect class="grow hotf" style="animation-delay: 0.18s" x="50" y="56" width="168" height="18" rx="9" />
-              <rect class="b" x="50" y="88" width="220" height="18" rx="9" />
-              <rect class="grow dim" style="animation-delay: 0.36s" x="50" y="88" width="96" height="18" rx="9" />
-              <rect class="b" x="50" y="120" width="220" height="18" rx="9" />
-              <rect class="grow dim" style="animation-delay: 0.54s" x="50" y="120" width="58" height="18" rx="9" />
-              <path class="dash" d="M180 12V156" />
-            </svg>
-          </div>
-          <div class="card panel" hidden>
-            <h3>Prospect data</h3>
-            <p>One clean database from many regional lists</p>
-            <a class="more" href="/projects/">How I did it →</a
-            ><svg class="art" viewBox="0 0 320 170" aria-hidden="true">
-              <rect class="b" x="24" y="16" width="62" height="26" rx="8" />
-              <path class="draw" pathLength="1" style="animation-delay: 0s" d="M86 29C150 29 150 85 212 85" />
-              <rect class="b" x="24" y="53" width="62" height="26" rx="8" />
-              <path class="draw" pathLength="1" style="animation-delay: 0.2s" d="M86 66C150 66 150 85 212 85" />
-              <rect class="b" x="24" y="90" width="62" height="26" rx="8" />
-              <path class="draw" pathLength="1" style="animation-delay: 0.4s" d="M86 103C150 103 150 85 212 85" />
-              <rect class="b" x="24" y="127" width="62" height="26" rx="8" />
-              <path class="draw" pathLength="1" style="animation-delay: 0.6s" d="M86 140C150 140 150 85 212 85" />
-              <rect class="hotf pop" style="animation-delay: 1.2s" x="212" y="50" width="78" height="70" rx="16" />
-            </svg>
+          <div class="pjs">
+            <a class="pjc rv" href="/#contact" data-ask="One-pager generator"
+              ><span class="pjt"
+                ><img
+                  src="/assets/images/project-one-pager-generator.webp"
+                  alt="Illustration of One-pager generator"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <h3>One-pager generator</h3>
+              <p>Turns your brand guidelines into a proposal one-pager on the fly, for quick follow-ups.</p>
+              <span class="pf"
+                ><span class="po">Request access <i>→</i></span
+                ><em class="pv0"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="10" rx="2.6" />
+                    <path d="M8.2 10.500V7.600a3.800 3.800 0 0 1 7.600 0v2.900" /></svg
+                  >Private</em
+                ></span
+              ></a
+            ><a class="pjc rv" href="/#contact" data-ask="Lead scoring dashboard"
+              ><span class="pjt"
+                ><img
+                  src="/assets/images/project-lead-scoring.webp"
+                  alt="Illustration of Lead scoring dashboard"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <h3>Lead scoring dashboard</h3>
+              <p>Scores ICP fit and sorts leads into MQL and SQL, so the sales team works on the right ones.</p>
+              <span class="pf"
+                ><span class="po">Request access <i>→</i></span
+                ><em class="pv0"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="10" rx="2.6" />
+                    <path d="M8.2 10.500V7.600a3.800 3.800 0 0 1 7.600 0v2.900" /></svg
+                  >Private</em
+                ></span
+              ></a
+            ><a class="pjc rv" href="/#contact" data-ask="Outbound and sales hub"
+              ><span class="pjt"
+                ><img
+                  src="/assets/images/project-outbound-hub.webp"
+                  alt="Illustration of Outbound and sales hub"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <h3>Outbound and sales hub</h3>
+              <p>My own MCP-based tool that brings outbound and sales into one central view.</p>
+              <span class="pf"
+                ><span class="po">Request access <i>→</i></span
+                ><em class="pv0"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="10" rx="2.6" />
+                    <path d="M8.2 10.500V7.600a3.800 3.800 0 0 1 7.600 0v2.900" /></svg
+                  >Private</em
+                ></span
+              ></a
+            ><a class="pjc rv" href="/#contact" data-ask="C-tracker"
+              ><span class="pjt"
+                ><img
+                  src="/assets/images/project-c-tracker.webp"
+                  alt="Illustration of C-tracker"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <h3>C-tracker</h3>
+              <p>A web app for freelance teachers to manage and keep account of their finances.</p>
+              <span class="pf"
+                ><span class="po">Request access <i>→</i></span
+                ><em class="pv0"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="10" rx="2.6" />
+                    <path d="M8.2 10.500V7.600a3.800 3.800 0 0 1 7.600 0v2.900" /></svg
+                  >Private</em
+                ></span
+              ></a
+            ><a class="pjc rv" href="/#contact" data-ask="Work tracker"
+              ><span class="pjt"
+                ><img
+                  src="/assets/images/project-work-tracker.webp"
+                  alt="Illustration of Work tracker"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <h3>Work tracker</h3>
+              <p>My own tracker for projects and deadlines. I write in plain language and it does the rest.</p>
+              <span class="pf"
+                ><span class="po">Request access <i>→</i></span
+                ><em class="pv0"
+                  ><svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="10.5" width="14" height="10" rx="2.6" />
+                    <path d="M8.2 10.500V7.600a3.800 3.800 0 0 1 7.600 0v2.900" /></svg
+                  >Private</em
+                ></span
+              ></a
+            ><a
+              class="pjc rv"
+              href="https://www.linkedin.com/posts/christmasatsquareshift-ugcPost-7409948276466257920-l6RY/"
+              target="_blank"
+              rel="noopener"
+              ><span class="pjt"
+                ><img
+                  src="/assets/images/project-event-films.webp"
+                  alt="Illustration of Event films"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <h3>Event films</h3>
+              <p>I also shoot and edit for employer branding.</p>
+              <span class="pf"
+                ><span class="po">Watch the reel <i>→</i></span></span
+              ></a
+            >
           </div>
         </div>
         <div class="sec">
@@ -332,297 +478,324 @@
             <h2>The drills behind my game</h2>
             <p class="s">Five drills, in the order a campaign runs. Pick one to see what I learn from</p>
           </div>
-          <div class="dr rv">
-            <div class="bd">
-              <svg viewBox="0 0 600 420" aria-hidden="true">
-                <path
-                  class="ck"
-                  d="M14 14H586V406H14zM300 14V406M14 120H92V300H14M586 120H508V300H586M14 172H44V248H14M586 172H556V248H586"
-                />
-                <circle class="ck" cx="300" cy="210" r="62" />
-                <path class="ps" d="M78 319Q101 197 192 126" />
-                <path class="ps" d="M192 126Q283 180 306 286" />
-                <path class="ps" d="M306 286Q329 167 420 101" />
-                <path class="ps" d="M420 101Q505 155 522 260" /></svg
-              ><svg class="tp" viewBox="0 0 600 420" aria-hidden="true">
-                <g class="bl">
-                  <circle r="10" fill="#fff" />
-                  <path fill="#08141A" d="M0-4.200l4 2.900-1.500 4.700h-5L-4-1.300z" />
-                </g>
-              </svg>
-              <div role="tablist" aria-label="Drills">
-                <button type="button" role="tab" id="dt0" aria-controls="dp0" aria-selected="true" tabindex="0" style="left: 13%; top: 76%">
-                  <b>1</b><span>Signal</span></button
-                ><button
-                  type="button"
-                  role="tab"
-                  id="dt1"
-                  aria-controls="dp1"
-                  aria-selected="false"
-                  tabindex="-1"
-                  style="left: 32%; top: 30%"
-                >
-                  <b>2</b><span>Find</span></button
-                ><button
-                  type="button"
-                  role="tab"
-                  id="dt2"
-                  aria-controls="dp2"
-                  aria-selected="false"
-                  tabindex="-1"
-                  style="left: 51%; top: 68%"
-                >
-                  <b>3</b><span>Enrich</span></button
-                ><button
-                  type="button"
-                  role="tab"
-                  id="dt3"
-                  aria-controls="dp3"
-                  aria-selected="false"
-                  tabindex="-1"
-                  style="left: 70%; top: 24%"
-                >
-                  <b>4</b><span>Send</span></button
-                ><button
-                  type="button"
-                  role="tab"
-                  id="dt4"
-                  aria-controls="dp4"
-                  aria-selected="false"
-                  tabindex="-1"
-                  style="left: 87%; top: 62%"
-                >
-                  <b>5</b><span>Learn</span>
-                </button>
-              </div>
+          <div class="pb rv">
+            <div class="pbs" role="tablist" aria-label="Drills">
+              <button type="button" role="tab" id="pt0" aria-controls="pp0" aria-selected="true" tabindex="0">
+                <span class="ob"
+                  ><img
+                    src="/assets/images/drill-signal.webp"
+                    alt=""
+                    width="560"
+                    height="560"
+                    loading="lazy"
+                    decoding="async" /></span
+                ><span class="fd"><b>Signal</b><small>Alerts and trigger events</small></span></button
+              ><button type="button" role="tab" id="pt1" aria-controls="pp1" aria-selected="false" tabindex="-1">
+                <span class="ob"
+                  ><img
+                    src="/assets/images/drill-find.webp"
+                    alt=""
+                    width="560"
+                    height="560"
+                    loading="lazy"
+                    decoding="async" /></span
+                ><span class="fd"><b>Find</b><small>Account and market research</small></span></button
+              ><button type="button" role="tab" id="pt2" aria-controls="pp2" aria-selected="false" tabindex="-1">
+                <span class="ob"
+                  ><img
+                    src="/assets/images/drill-enrich.webp"
+                    alt=""
+                    width="560"
+                    height="560"
+                    loading="lazy"
+                    decoding="async" /></span
+                ><span class="fd"><b>Enrich</b><small>Data waterfalls and clean-up</small></span></button
+              ><button type="button" role="tab" id="pt3" aria-controls="pp3" aria-selected="false" tabindex="-1">
+                <span class="ob"
+                  ><img
+                    src="/assets/images/drill-send.webp"
+                    alt=""
+                    width="560"
+                    height="560"
+                    loading="lazy"
+                    decoding="async" /></span
+                ><span class="fd"><b>Send</b><small>Deliverability and outreach</small></span></button
+              ><button type="button" role="tab" id="pt4" aria-controls="pp4" aria-selected="false" tabindex="-1">
+                <span class="ob"
+                  ><img
+                    src="/assets/images/drill-learn.webp"
+                    alt=""
+                    width="560"
+                    height="560"
+                    loading="lazy"
+                    decoding="async" /></span
+                ><span class="fd"><b>Learn</b><small>Reply data and CRM</small></span>
+              </button>
             </div>
-            <div class="dps">
-              <div class="dp" role="tabpanel" id="dp0" aria-labelledby="dt0">
-                <p class="k">Drill 1 of 5</p>
+            <div class="pp" role="tabpanel" id="pp0" aria-labelledby="pt0">
+              <div class="phd">
                 <h3>Spot the signal</h3>
-                <p class="wy">Start when something changes at a company, not when a list says so.</p>
-                <ul>
-                  <li>
-                    <a href="https://www.youtube.com/watch?v=ax2IrnqRe2U" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>H</b><img loading="lazy" src="https://i.ytimg.com/vi/ax2IrnqRe2U/hqdefault.jpg" alt="" /><i class="play"
-                            >▶</i
-                          ></span
-                        ></span
-                      ><span class="tt"
-                        ><em>Watch</em><b>How UserPilot scaled with signal-based outbound and ABM</b
-                        ><small>Contact a company because something happened</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://github.com/dgtlmoon/changedetection.io" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>C</b
-                          ><img loading="lazy" src="https://opengraph.githubassets.com/1/dgtlmoon/changedetection.io" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>Changedetection.io</b><small>Alerts when a web page changes</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://f5bot.com/" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv tile"
-                          ><b>F</b
-                          ><img loading="lazy" src="https://www.google.com/s2/favicons?domain=f5bot.com&amp;sz=128" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>F5Bot</b><small>Keyword alerts from Reddit and Hacker News</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                </ul>
-                <div class="df">
-                  <button type="button" class="nx">Next drill <span>→</span></button
-                  ><a href="/resources/?category=Signals">More in Signals</a>
-                </div>
+                <p>Start when something changes at a company, not when a list says so.</p>
               </div>
-              <div class="dp" role="tabpanel" id="dp1" aria-labelledby="dt1" hidden>
-                <p class="k">Drill 2 of 5</p>
+              <ul>
+                <li>
+                  <a href="https://www.youtube.com/watch?v=ax2IrnqRe2U" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>H</b><img loading="lazy" src="https://i.ytimg.com/vi/ax2IrnqRe2U/hqdefault.jpg" alt="" /><i
+                          class="play"
+                          >▶</i
+                        ></span
+                      ></span
+                    ><span class="pt"
+                      ><em>Watch</em><b>How UserPilot scaled with signal-based outbound and ABM</b
+                      ><small>Contact a company because something happened</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://github.com/dgtlmoon/changedetection.io" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>C</b
+                        ><img
+                          loading="lazy"
+                          src="https://opengraph.githubassets.com/1/dgtlmoon/changedetection.io"
+                          alt="" /></span></span
+                    ><span class="pt"
+                      ><em>Try</em><b>Changedetection.io</b><small>Alerts when a web page changes</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://f5bot.com/" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv tile"
+                        ><b>F</b
+                        ><img
+                          loading="lazy"
+                          src="https://www.google.com/s2/favicons?domain=f5bot.com&amp;sz=128"
+                          alt="" /></span></span
+                    ><span class="pt"
+                      ><em>Try</em><b>F5Bot</b><small>Keyword alerts from Reddit and Hacker News</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+              </ul>
+              <p class="pm">
+                <a href="/resources/?category=Signals">More in Signals <span>→</span></a>
+              </p>
+            </div>
+            <div class="pp" role="tabpanel" id="pp1" aria-labelledby="pt1" hidden>
+              <div class="phd">
                 <h3>Find the accounts</h3>
-                <p class="wy">Work out which companies fit before looking for people.</p>
-                <ul>
-                  <li>
-                    <a href="https://www.youtube.com/watch?v=r42AFc9eQq8" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>H</b><img loading="lazy" src="https://i.ytimg.com/vi/r42AFc9eQq8/hqdefault.jpg" alt="" /><i class="play"
-                            >▶</i
-                          ></span
-                        ></span
-                      ><span class="tt"
-                        ><em>Watch</em><b>How to find companies using a certain technology</b
-                        ><small>Find companies by the tools they use</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>F</b><img loading="lazy" src="https://opengraph.githubassets.com/1/firecrawl/firecrawl" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>Firecrawl</b><small>Crawls and extracts web pages for agents</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://github.com/assafelovic/gpt-researcher" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>G</b
-                          ><img loading="lazy" src="https://opengraph.githubassets.com/1/assafelovic/gpt-researcher" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>Gpt-researcher</b><small>Agent that writes research reports</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                </ul>
-                <div class="df">
-                  <button type="button" class="nx">Next drill <span>→</span></button
-                  ><a href="/resources/?category=Research">More in Research</a>
-                </div>
+                <p>Work out which companies fit before looking for people.</p>
               </div>
-              <div class="dp" role="tabpanel" id="dp2" aria-labelledby="dt2" hidden>
-                <p class="k">Drill 3 of 5</p>
+              <ul>
+                <li>
+                  <a href="https://www.youtube.com/watch?v=r42AFc9eQq8" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>H</b><img loading="lazy" src="https://i.ytimg.com/vi/r42AFc9eQq8/hqdefault.jpg" alt="" /><i
+                          class="play"
+                          >▶</i
+                        ></span
+                      ></span
+                    ><span class="pt"
+                      ><em>Watch</em><b>How to find companies using a certain technology</b
+                      ><small>Find companies by the tools they use</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>F</b
+                        ><img
+                          loading="lazy"
+                          src="https://opengraph.githubassets.com/1/firecrawl/firecrawl"
+                          alt="" /></span></span
+                    ><span class="pt"
+                      ><em>Try</em><b>Firecrawl</b><small>Crawls and extracts web pages for agents</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://github.com/assafelovic/gpt-researcher" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>G</b
+                        ><img
+                          loading="lazy"
+                          src="https://opengraph.githubassets.com/1/assafelovic/gpt-researcher"
+                          alt="" /></span></span
+                    ><span class="pt"
+                      ><em>Try</em><b>Gpt-researcher</b><small>Agent that writes research reports</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+              </ul>
+              <p class="pm">
+                <a href="/resources/?category=Research">More in Research <span>→</span></a>
+              </p>
+            </div>
+            <div class="pp" role="tabpanel" id="pp2" aria-labelledby="pt2" hidden>
+              <div class="phd">
                 <h3>Enrich the data</h3>
-                <p class="wy">Fill the gaps, remove duplicates, then trust the list.</p>
-                <ul>
-                  <li>
-                    <a href="https://www.youtube.com/watch?v=6l8CThrSJEY" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>U</b><img loading="lazy" src="https://i.ytimg.com/vi/6l8CThrSJEY/hqdefault.jpg" alt="" /><i class="play"
-                            >▶</i
-                          ></span
-                        ></span
-                      ><span class="tt"
-                        ><em>Watch</em><b>Unlimited leads with a Clay enrichment waterfall</b
-                        ><small>Try data providers in turn; pay the next only for misses</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://www.clay.com/" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv tile"
-                          ><b>C</b
-                          ><img loading="lazy" src="https://www.google.com/s2/favicons?domain=clay.com&amp;sz=128" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>Clay</b><small>Enrichment tables for GTM teams</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://github.com/OpenRefine/OpenRefine" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>O</b
-                          ><img loading="lazy" src="https://opengraph.githubassets.com/1/OpenRefine/OpenRefine" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>OpenRefine</b><small>Cleans messy data</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                </ul>
-                <div class="df">
-                  <button type="button" class="nx">Next drill <span>→</span></button><a href="/resources/?category=Data">More in Data</a>
-                </div>
+                <p>Fill the gaps, remove duplicates, then trust the list.</p>
               </div>
-              <div class="dp" role="tabpanel" id="dp3" aria-labelledby="dt3" hidden>
-                <p class="k">Drill 4 of 5</p>
+              <ul>
+                <li>
+                  <a href="https://www.youtube.com/watch?v=6l8CThrSJEY" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>U</b><img loading="lazy" src="https://i.ytimg.com/vi/6l8CThrSJEY/hqdefault.jpg" alt="" /><i
+                          class="play"
+                          >▶</i
+                        ></span
+                      ></span
+                    ><span class="pt"
+                      ><em>Watch</em><b>Unlimited leads with a Clay enrichment waterfall</b
+                      ><small>Try data providers in turn; pay the next only for misses</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://www.clay.com/" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv tile"
+                        ><b>C</b
+                        ><img
+                          loading="lazy"
+                          src="https://www.google.com/s2/favicons?domain=clay.com&amp;sz=128"
+                          alt="" /></span></span
+                    ><span class="pt"><em>Try</em><b>Clay</b><small>Enrichment tables for GTM teams</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://github.com/OpenRefine/OpenRefine" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>O</b
+                        ><img
+                          loading="lazy"
+                          src="https://opengraph.githubassets.com/1/OpenRefine/OpenRefine"
+                          alt="" /></span></span
+                    ><span class="pt"><em>Try</em><b>OpenRefine</b><small>Cleans messy data</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+              </ul>
+              <p class="pm">
+                <a href="/resources/?category=Data">More in Data <span>→</span></a>
+              </p>
+            </div>
+            <div class="pp" role="tabpanel" id="pp3" aria-labelledby="pt3" hidden>
+              <div class="phd">
                 <h3>Send with care</h3>
-                <p class="wy">Reach the inbox first. Good copy cannot help an email nobody sees.</p>
-                <ul>
-                  <li>
-                    <a href="https://www.youtube.com/watch?v=Byq1A___oK0" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>M</b><img loading="lazy" src="https://i.ytimg.com/vi/Byq1A___oK0/hqdefault.jpg" alt="" /><i class="play"
-                            >▶</i
-                          ></span
-                        ></span
-                      ><span class="tt"
-                        ><em>Watch</em><b>Mapping the enterprise B2B buying committee</b
-                        ><small>Find the problem owner, budget holder and blocker</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://mxtoolbox.com/" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv tile"
-                          ><b>M</b
-                          ><img
-                            loading="lazy"
-                            src="https://www.google.com/s2/favicons?domain=mxtoolbox.com&amp;sz=128"
-                            alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>MXToolbox</b><small>Checks DNS records</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://support.google.com/a/answer/81126?hl=en" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv tile"
-                          ><b>G</b
-                          ><img
-                            loading="lazy"
-                            src="https://www.google.com/s2/favicons?domain=support.google.com&amp;sz=128"
-                            alt="" /></span></span
-                      ><span class="tt"><em>Read</em><b>Google sender guidelines</b><small>Gmail requirements for senders</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                </ul>
-                <div class="df">
-                  <button type="button" class="nx">Next drill <span>→</span></button
-                  ><a href="/resources/?category=Outbound">More in Outbound</a>
-                </div>
+                <p>Reach the inbox first. Good copy cannot help an email nobody sees.</p>
               </div>
-              <div class="dp" role="tabpanel" id="dp4" aria-labelledby="dt4" hidden>
-                <p class="k">Drill 5 of 5</p>
+              <ul>
+                <li>
+                  <a href="https://www.youtube.com/watch?v=Byq1A___oK0" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>M</b><img loading="lazy" src="https://i.ytimg.com/vi/Byq1A___oK0/hqdefault.jpg" alt="" /><i
+                          class="play"
+                          >▶</i
+                        ></span
+                      ></span
+                    ><span class="pt"
+                      ><em>Watch</em><b>Mapping the enterprise B2B buying committee</b
+                      ><small>Find the problem owner, budget holder and blocker</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://mxtoolbox.com/" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv tile"
+                        ><b>M</b
+                        ><img
+                          loading="lazy"
+                          src="https://www.google.com/s2/favicons?domain=mxtoolbox.com&amp;sz=128"
+                          alt="" /></span></span
+                    ><span class="pt"><em>Try</em><b>MXToolbox</b><small>Checks DNS records</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://support.google.com/a/answer/81126?hl=en" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv tile"
+                        ><b>G</b
+                        ><img
+                          loading="lazy"
+                          src="https://www.google.com/s2/favicons?domain=support.google.com&amp;sz=128"
+                          alt="" /></span></span
+                    ><span class="pt"
+                      ><em>Read</em><b>Google sender guidelines</b><small>Gmail requirements for senders</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+              </ul>
+              <p class="pm">
+                <a href="/resources/?category=Outbound">More in Outbound <span>→</span></a>
+              </p>
+            </div>
+            <div class="pp" role="tabpanel" id="pp4" aria-labelledby="pt4" hidden>
+              <div class="phd">
                 <h3>Read the result</h3>
-                <p class="wy">Count the replies that lead to meetings, then change one thing.</p>
-                <ul>
-                  <li>
-                    <a href="https://www.youtube.com/watch?v=0NKeDg1EF4U" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>T</b><img loading="lazy" src="https://i.ytimg.com/vi/0NKeDg1EF4U/hqdefault.jpg" alt="" /><i class="play"
-                            >▶</i
-                          ></span
-                        ></span
-                      ><span class="tt"
-                        ><em>Watch</em><b>The only 4 cold email metrics that matter</b
-                        ><small>Interest, against fit plus agreement to talk</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://github.com/twentyhq/twenty" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>T</b><img loading="lazy" src="https://opengraph.githubassets.com/1/twentyhq/twenty" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>Twenty</b><small>Open CRM</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                  <li>
-                    <a href="https://github.com/nocodb/nocodb" target="_blank" rel="noopener"
-                      ><span class="th"
-                        ><span class="pv"
-                          ><b>N</b><img loading="lazy" src="https://opengraph.githubassets.com/1/nocodb/nocodb" alt="" /></span></span
-                      ><span class="tt"><em>Try</em><b>Nocodb</b><small>Self-hosted Airtable alternative</small></span
-                      ><i>↗</i></a
-                    >
-                  </li>
-                </ul>
-                <div class="df">
-                  <button type="button" class="nx">Run it again <span>→</span></button><a href="/resources/?category=Data">More in Data</a>
-                </div>
+                <p>Count the replies that lead to meetings, then change one thing.</p>
               </div>
+              <ul>
+                <li>
+                  <a href="https://www.youtube.com/watch?v=0NKeDg1EF4U" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>T</b><img loading="lazy" src="https://i.ytimg.com/vi/0NKeDg1EF4U/hqdefault.jpg" alt="" /><i
+                          class="play"
+                          >▶</i
+                        ></span
+                      ></span
+                    ><span class="pt"
+                      ><em>Watch</em><b>The only 4 cold email metrics that matter</b
+                      ><small>Interest, against fit plus agreement to talk</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://github.com/twentyhq/twenty" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>T</b
+                        ><img
+                          loading="lazy"
+                          src="https://opengraph.githubassets.com/1/twentyhq/twenty"
+                          alt="" /></span></span
+                    ><span class="pt"><em>Try</em><b>Twenty</b><small>Open CRM</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+                <li>
+                  <a href="https://github.com/nocodb/nocodb" target="_blank" rel="noopener"
+                    ><span class="pv"
+                      ><span class="pv"
+                        ><b>N</b
+                        ><img
+                          loading="lazy"
+                          src="https://opengraph.githubassets.com/1/nocodb/nocodb"
+                          alt="" /></span></span
+                    ><span class="pt"><em>Try</em><b>Nocodb</b><small>Self-hosted Airtable alternative</small></span
+                    ><span class="po">Open <i>→</i></span></a
+                  >
+                </li>
+              </ul>
+              <p class="pm">
+                <a href="/resources/?category=Data">More in Data <span>→</span></a>
+              </p>
             </div>
           </div>
           <p class="c allr">
@@ -646,28 +819,69 @@
               aria-pressed="false"
             >
               <i
-                ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hubspot.svg); --c: #ff7a59"></s
+                ><s
+                  class="lg"
+                  style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hubspot.svg); --c: #ff7a59"
+                ></s
                 ><u>1</u></i
               >HubSpot</button
-            ><button type="button" style="left: 13%; top: 68%" data-r="Defence. Traffic and behaviour" aria-pressed="false">
+            ><button
+              type="button"
+              style="left: 13%; top: 68%"
+              data-r="Defence. Traffic and behaviour"
+              aria-pressed="false"
+            >
               <i
                 ><s
                   class="lg"
-                  style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googleanalytics.svg); --c: #e37400"
+                  style="
+                    --u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googleanalytics.svg);
+                    --c: #e37400;
+                  "
                 ></s
                 ><u>2</u></i
               >GA4</button
-            ><button type="button" style="left: 38%; top: 72%" data-r="Defence. Company technology and hiring signals" aria-pressed="false">
-              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=theirstack.com&amp;sz=128" alt="" data-f="T" /><u>4</u></i
+            ><button
+              type="button"
+              style="left: 38%; top: 72%"
+              data-r="Defence. Company technology and hiring signals"
+              aria-pressed="false"
+            >
+              <i
+                ><img
+                  class="lg"
+                  src="https://www.google.com/s2/favicons?domain=theirstack.com&amp;sz=128"
+                  alt=""
+                  data-f="T"
+                /><u>4</u></i
               >TheirStack</button
-            ><button type="button" style="left: 62%; top: 72%" data-r="Defence. Shows who is visiting the website" aria-pressed="false">
-              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=rb2b.com&amp;sz=128" alt="" data-f="R" /><u>5</u></i
+            ><button
+              type="button"
+              style="left: 62%; top: 72%"
+              data-r="Defence. Shows who is visiting the website"
+              aria-pressed="false"
+            >
+              <i
+                ><img
+                  class="lg"
+                  src="https://www.google.com/s2/favicons?domain=rb2b.com&amp;sz=128"
+                  alt=""
+                  data-f="R"
+                /><u>5</u></i
               >RB2B</button
-            ><button type="button" style="left: 87%; top: 68%" data-r="Defence. Search performance" aria-pressed="false">
+            ><button
+              type="button"
+              style="left: 87%; top: 68%"
+              data-r="Defence. Search performance"
+              aria-pressed="false"
+            >
               <i
                 ><s
                   class="lg"
-                  style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesearchconsole.svg); --c: #458cf5"
+                  style="
+                    --u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesearchconsole.svg);
+                    --c: #458cf5;
+                  "
                 ></s
                 ><u>3</u></i
               >Search Console</button
@@ -678,7 +892,13 @@
               aria-pressed="false"
             >
               <i
-                ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesheets.svg); --c: #34a853"></s
+                ><s
+                  class="lg"
+                  style="
+                    --u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlesheets.svg);
+                    --c: #34a853;
+                  "
+                ></s
                 ><u>8</u></i
               >Google Sheets</button
             ><button
@@ -688,19 +908,60 @@
               aria-pressed="true"
             >
               <i
-                ><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/claude.svg); --c: #d97757"></s
+                ><s
+                  class="lg"
+                  style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/claude.svg); --c: #d97757"
+                ></s
                 ><u>10</u></i
               >Claude</button
-            ><button type="button" style="left: 80%; top: 46%" data-r="Midfield. Prospect data and enrichment" aria-pressed="false">
-              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=apollo.io&amp;sz=128" alt="" data-f="A" /><u>6</u></i
+            ><button
+              type="button"
+              style="left: 80%; top: 46%"
+              data-r="Midfield. Prospect data and enrichment"
+              aria-pressed="false"
+            >
+              <i
+                ><img
+                  class="lg"
+                  src="https://www.google.com/s2/favicons?domain=apollo.io&amp;sz=128"
+                  alt=""
+                  data-f="A"
+                /><u>6</u></i
               >Apollo</button
-            ><button type="button" style="left: 18%; top: 21%" data-r="Attack. Finds the right people in each account" aria-pressed="false">
-              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128" alt="" data-f="S" /><u>7</u></i
+            ><button
+              type="button"
+              style="left: 18%; top: 21%"
+              data-r="Attack. Finds the right people in each account"
+              aria-pressed="false"
+            >
+              <i
+                ><img
+                  class="lg"
+                  src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                  alt=""
+                  data-f="S"
+                /><u>7</u></i
               >Sales Nav</button
-            ><button type="button" style="left: 50%; top: 15%" data-r="Attack. Outbound email: takes the shots" aria-pressed="false">
-              <i><img class="lg" src="https://www.google.com/s2/favicons?domain=instantly.ai&amp;sz=128" alt="" data-f="I" /><u>9</u></i
+            ><button
+              type="button"
+              style="left: 50%; top: 15%"
+              data-r="Attack. Outbound email: takes the shots"
+              aria-pressed="false"
+            >
+              <i
+                ><img
+                  class="lg"
+                  src="https://www.google.com/s2/favicons?domain=instantly.ai&amp;sz=128"
+                  alt=""
+                  data-f="I"
+                /><u>9</u></i
               >Instantly</button
-            ><button type="button" style="left: 82%; top: 21%" data-r="Attack. Turns interest into conversations" aria-pressed="false">
+            ><button
+              type="button"
+              style="left: 82%; top: 21%"
+              data-r="Attack. Turns interest into conversations"
+              aria-pressed="false"
+            >
               <i
                 ><s
                   class="lg"
@@ -718,24 +979,58 @@
             <p class="k">On the bench</p>
             <div>
               <button type="button" data-r="Bench. Outbound sequences" aria-pressed="false">
-                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=lemlist.com&amp;sz=128" alt="" data-f="L" /></i
+                <i
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=lemlist.com&amp;sz=128"
+                    alt=""
+                    data-f="L" /></i
                 >Lemlist</button
               ><button type="button" data-r="Bench. Google Postmaster Tools: email deliverability" aria-pressed="false">
-                <i><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gmail.svg); --c: #ea4335"></s></i
+                <i
+                  ><s
+                    class="lg"
+                    style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/gmail.svg); --c: #ea4335"
+                  ></s></i
                 >Postmaster</button
               ><button type="button" data-r="Bench. Website visitor intent" aria-pressed="false">
-                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=warmly.ai&amp;sz=128" alt="" data-f="W" /></i
+                <i
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=warmly.ai&amp;sz=128"
+                    alt=""
+                    data-f="W" /></i
                 >Warmly</button
               ><button type="button" data-r="Bench. Contact enrichment" aria-pressed="false">
-                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=fullenrich.com&amp;sz=128" alt="" data-f="F" /></i
+                <i
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=fullenrich.com&amp;sz=128"
+                    alt=""
+                    data-f="F" /></i
                 >FullEnrich</button
               ><button type="button" data-r="Bench. Finds contact details" aria-pressed="false">
-                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=contactout.com&amp;sz=128" alt="" data-f="C" /></i
+                <i
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=contactout.com&amp;sz=128"
+                    alt=""
+                    data-f="C" /></i
                 >ContactOut</button
               ><button type="button" data-r="Bench. Sales calling" aria-pressed="false">
-                <i><img class="lg" src="https://www.google.com/s2/favicons?domain=nooks.ai&amp;sz=128" alt="" data-f="N" /></i>Nooks</button
+                <i
+                  ><img
+                    class="lg"
+                    src="https://www.google.com/s2/favicons?domain=nooks.ai&amp;sz=128"
+                    alt=""
+                    data-f="N" /></i
+                >Nooks</button
               ><button type="button" data-r="Bench. Code and version control" aria-pressed="false">
-                <i><s class="lg" style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/github.svg); --c: #181717"></s></i
+                <i
+                  ><s
+                    class="lg"
+                    style="--u: url(https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/github.svg); --c: #181717"
+                  ></s></i
                 >GitHub
               </button>
             </div>
@@ -745,10 +1040,10 @@
           <div class="hd rv c">
             <p class="k">Dressing room</p>
             <h2>The people who shaped my game</h2>
-            <p class="s">What I learnt from each of them</p>
+            <p class="s">What I learnt from each of them. Flip a card to hear their side</p>
           </div>
           <div class="folk">
-            <article class="flip fixed rv">
+            <article class="flip rv">
               <div class="in">
                 <div class="side fr">
                   <div class="who">
@@ -765,12 +1060,42 @@
                     </div>
                   </div>
                   <p class="k">What I took from Arvind</p>
-                  <h4>Earn the attention first</h4>
-                  <p class="d">Good inbound is patient work. You earn the click long before anyone fills in a form.</p>
+                  <h4>Messaging and positioning</h4>
+                  <p class="d">
+                    Arvind gave me the opportunity to explore inbound and content marketing more deeply. Working with
+                    him taught me how to approach messaging, positioning and communicate complex business offerings in a
+                    way that resonates with the intended audience.
+                  </p>
+                  <button type="button" class="fb">Hear from Arvind <span>↻</span></button>
+                </div>
+                <div class="side bk" inert>
+                  <b class="qm" aria-hidden="true">“</b>
+                  <blockquote>
+                    Saai contributed to several of our inbound and content marketing initiatives. His ability to
+                    understand our offerings and translate technical concepts into meaningful content helped us
+                    strengthen our messaging and connect content efforts with business development.
+                  </blockquote>
+                  <p class="by"><b>Arvind Venkatesh</b><br />Inbound, SquareShift</p>
+                  <div class="ft">
+                    <a
+                      class="li"
+                      href="https://in.linkedin.com/in/arvind-venkatesh"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="Arvind Venkatesh on LinkedIn"
+                      ><i
+                        ><img
+                          class="lg"
+                          src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                          alt=""
+                          data-f="L" /></i
+                      >LinkedIn <span>↗</span></a
+                    ><button type="button" class="fb">Back <span>↻</span></button>
+                  </div>
                 </div>
               </div>
             </article>
-            <article class="flip fixed rv">
+            <article class="flip rv">
               <div class="in">
                 <div class="side fr">
                   <div class="who">
@@ -781,12 +1106,42 @@
                     </div>
                   </div>
                   <p class="k">What I took from Karthik</p>
-                  <h4>Start with the account</h4>
-                  <p class="d">Outbound is not about volume. Pick the right account, have a real reason to write, then follow up.</p>
+                  <h4>Look beyond templates and scripts</h4>
+                  <p class="d">
+                    Karthik taught me a lot about outbound sales and understanding people. I learnt to look beyond
+                    templates and scripts, and pay more attention to conversations, context and what makes outreach
+                    genuinely relevant.
+                  </p>
+                  <button type="button" class="fb">Hear from Karthik <span>↻</span></button>
+                </div>
+                <div class="side bk" inert>
+                  <b class="qm" aria-hidden="true">“</b>
+                  <blockquote>
+                    Saai brought a marketing perspective into our outbound efforts. We exchanged ideas around
+                    prospecting, messaging and understanding people, and his approach often encouraged us to look beyond
+                    conventional outreach methods.
+                  </blockquote>
+                  <p class="by"><b>Karthik Raju</b><br />Sales and Delivery, SquareShift</p>
+                  <div class="ft">
+                    <a
+                      class="li"
+                      href="https://in.linkedin.com/in/reachkarthikraju"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="Karthik Raju on LinkedIn"
+                      ><i
+                        ><img
+                          class="lg"
+                          src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                          alt=""
+                          data-f="L" /></i
+                      >LinkedIn <span>↗</span></a
+                    ><button type="button" class="fb">Back <span>↻</span></button>
+                  </div>
                 </div>
               </div>
             </article>
-            <article class="flip fixed rv">
+            <article class="flip rv">
               <div class="in">
                 <div class="side fr">
                   <div class="who">
@@ -803,12 +1158,42 @@
                     </div>
                   </div>
                   <p class="k">What I took from Jithendra</p>
-                  <h4>Open doors for others</h4>
-                  <p class="d">He helped me find my way into GTM engineering. I want to do the same for the next person.</p>
+                  <h4>How GTM systems fit together</h4>
+                  <p class="d">
+                    Jithendra played an important role in my transition into GTM Engineering. I learnt how different GTM
+                    systems fit together, how workflows can be structured and how technology can connect marketing and
+                    sales operations.
+                  </p>
+                  <button type="button" class="fb">Hear from Jithendra <span>↻</span></button>
+                </div>
+                <div class="side bk" inert>
+                  <b class="qm" aria-hidden="true">“</b>
+                  <blockquote>
+                    Working with Saai during his transition into GTM Engineering was an interesting experience. He
+                    brought his marketing background into technical GTM discussions and showed a genuine interest in
+                    understanding systems, workflows and automation.
+                  </blockquote>
+                  <p class="by"><b>Jithendra Prasad</b><br />GTM engineer</p>
+                  <div class="ft">
+                    <a
+                      class="li"
+                      href="https://in.linkedin.com/in/jithendra-prasad-4485b3210"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="Jithendra Prasad on LinkedIn"
+                      ><i
+                        ><img
+                          class="lg"
+                          src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                          alt=""
+                          data-f="L" /></i
+                      >LinkedIn <span>↗</span></a
+                    ><button type="button" class="fb">Back <span>↻</span></button>
+                  </div>
                 </div>
               </div>
             </article>
-            <article class="flip fixed rv">
+            <article class="flip rv">
               <div class="in">
                 <div class="side fr">
                   <div class="who">
@@ -825,8 +1210,38 @@
                     </div>
                   </div>
                   <p class="k">What I took from Thiru</p>
-                  <h4>Learn the fundamentals</h4>
-                  <p class="d">Channels keep changing. The reasons people search, click and buy change far less.</p>
+                  <h4>SEO and ads from the fundamentals</h4>
+                  <p class="d">
+                    Thiru helped me build my understanding of SEO and digital advertising from the fundamentals. Our
+                    conversations helped me understand how different digital channels work and how to approach marketing
+                    more strategically.
+                  </p>
+                  <button type="button" class="fb">Hear from Thiru <span>↻</span></button>
+                </div>
+                <div class="side bk" inert>
+                  <b class="qm" aria-hidden="true">“</b>
+                  <blockquote>
+                    I had the opportunity to work with Saai on digital marketing, particularly SEO and paid advertising.
+                    His curiosity and ability to connect concepts with practical marketing applications made our
+                    discussions and collaboration valuable.
+                  </blockquote>
+                  <p class="by"><b>Thiru Moorthy</b><br />Digital marketing expert, WNS</p>
+                  <div class="ft">
+                    <a
+                      class="li"
+                      href="https://in.linkedin.com/in/heyitsthiru"
+                      target="_blank"
+                      rel="noopener"
+                      aria-label="Thiru Moorthy on LinkedIn"
+                      ><i
+                        ><img
+                          class="lg"
+                          src="https://www.google.com/s2/favicons?domain=linkedin.com&amp;sz=128"
+                          alt=""
+                          data-f="L" /></i
+                      >LinkedIn <span>↗</span></a
+                    ><button type="button" class="fb">Back <span>↻</span></button>
+                  </div>
                 </div>
               </div>
             </article>
@@ -842,7 +1257,8 @@
                 <ul class="cd">
                   <li><span>Email</span><a href="mailto:writetosaai@gmail.com">writetosaai@gmail.com</a></li>
                   <li>
-                    <span>LinkedIn</span><a href="https://linkedin.com/in/saaiboopathy" target="_blank" rel="noopener">in/saaiboopathy</a>
+                    <span>LinkedIn</span
+                    ><a href="https://linkedin.com/in/saaiboopathy" target="_blank" rel="noopener">in/saaiboopathy</a>
                   </li>
                   <li><span>Based in</span>Bangalore, India</li>
                 </ul>
@@ -853,12 +1269,14 @@
                   ><label>Email<input type="email" name="email" autocomplete="email" required /></label>
                 </div>
                 <label>Message<textarea name="message" rows="5" required></textarea></label
-                ><input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" /><button
-                  type="submit"
-                  class="btn"
-                >
-                  Send message <span>→</span>
-                </button>
+                ><input
+                  class="hp"
+                  type="text"
+                  name="_gotcha"
+                  tabindex="-1"
+                  autocomplete="off"
+                  aria-hidden="true"
+                /><button type="submit" class="btn">Send message <span>→</span></button>
                 <p class="fs" role="status"></p>
               </form>
             </div>
@@ -872,7 +1290,8 @@
           <p class="fbig">Good systems<br /><i>win seasons.</i></p>
           <nav aria-label="Footer">
             <p class="k">Pages</p>
-            <a href="/">Home</a><a href="/about/">About</a><a href="/projects/">Projects</a><a href="/resources/">Resources</a>
+            <a href="/">Home</a><a href="/about/">About</a><a href="/projects/">Projects</a
+            ><a href="/resources/">Resources</a>
           </nav>
           <div>
             <p class="k">Connect</p>
@@ -905,7 +1324,8 @@
         ><a href="/projects/" aria-label="Projects"
           ><svg viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z" /></svg><span>Projects</span></a
         ><a href="/resources/" aria-label="Resources"
-          ><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" /></svg><span>Resources</span></a
+          ><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" /></svg
+          ><span>Resources</span></a
         >
       </nav>
       <a class="hi" href="/#contact" aria-label="Kick off: contact Saai"

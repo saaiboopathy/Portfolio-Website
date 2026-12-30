@@ -4,7 +4,10 @@ import { initImages } from './modules/images.js';
 import { initFlowBackground } from './modules/flow-background.js';
 import { initReveal } from './modules/reveal.js';
 import { initHeroPitch } from './modules/hero-pitch.js';
-import { initProjectTabs } from './modules/project-tabs.js';
+import { initHeroKick } from './modules/hero-kick.js';
+import { initPortraitClip } from './modules/portraits.js';
+import { initCutOut } from './modules/portraits.js';
+import { initProjectAccess } from './modules/project-access.js';
 import { initDrills } from './modules/drills.js';
 import { initLineup } from './modules/lineup.js';
 import { initFlipCards } from './modules/flip-cards.js';
@@ -23,7 +26,10 @@ for (const start of [
   initFlowBackground,
   initReveal,
   initHeroPitch,
-  initProjectTabs,
+  initHeroKick,
+  initPortraitClip,
+  initCutOut,
+  initProjectAccess,
   initDrills,
   initLineup,
   initFlipCards,
@@ -33,7 +39,7 @@ for (const start of [
   initFooter,
 ]) {
   try {
-    start();
+    Promise.resolve(start()).catch((error) => console.error(start.name, error));
   } catch (error) {
     console.error(start.name, error);
   }

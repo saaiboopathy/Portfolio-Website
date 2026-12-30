@@ -30,7 +30,8 @@ export function initResources() {
     RF.forEach((b) => {
       const on = b.textContent === c;
       b.setAttribute('aria-pressed', on);
-      if (on) b.parentNode.scrollTo({ left: b.offsetLeft - 60, behavior: still ? 'auto' : 'smooth' });
+      if (on)
+        b.parentNode.scrollTo({ left: b.offsetLeft - 60, behavior: still ? 'auto' : 'smooth' });
     });
     lib();
   }

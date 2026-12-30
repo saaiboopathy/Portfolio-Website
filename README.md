@@ -19,7 +19,9 @@ assets/
   js/
     main.js             Starts every module
     modules/            One file per feature
-  fonts/  images/
+    vendor/             hero-kick.min.js, built from tools/hero-kick
+  fonts/  images/  video/
+tools/hero-kick/        Readable source of the opening kick (three.js)
 robots.txt              Asks search engines to stay out
 CNAME                   Custom domain
 ```
@@ -41,6 +43,8 @@ Then visit http://localhost:8000
 - **Colours:** `assets/css/tokens.css`
 - **Background ribbon:** `assets/js/modules/flow-background.js`
 - **Pitch light, size and trail:** `assets/js/modules/hero-pitch.js`
+- **Opening kick:** `tools/hero-kick/hero-kick.js`. Rebuild with `npx esbuild hero-kick.js --bundle --minify --format=iife --outfile=../../assets/js/vendor/hero-kick.min.js` (needs `npm install three@0.160`)
+- **Projects:** the cards in `index.html` and the rows in `projects/index.html`. `data-ask` is the name placed in the contact form
 - **Touchline notes:** `assets/js/modules/coach.js`
 - **Contact form:** the form in `index.html`, sent through Formspree
 - **Header and footer:** repeated in each HTML page, so change them in all five

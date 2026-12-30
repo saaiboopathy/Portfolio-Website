@@ -1,0 +1,165 @@
+.bk blockquote {
+  font-size: clamp(16.5px, 1.5vw, 18.5px);
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  margin-bottom: auto;
+}
+.bk .by {
+  margin-top: 18px;
+}
+.say u {
+  text-decoration: none;
+  background: linear-gradient(var(--acc), var(--acc)) 0 96%/100% 3px no-repeat;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.cut {
+  position: relative;
+  width: 100%;
+  justify-self: end;
+  aspect-ratio: 700/730;
+  margin: 0;
+}
+.cut > svg:not(.hd) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.cut .hd {
+  position: absolute;
+}
+.g0 {
+  stop-color: #2fae7a;
+  stop-opacity: 0.62;
+}
+.g1 {
+  stop-color: #2fae7a;
+  stop-opacity: 0;
+}
+:root:not(.night) .g0 {
+  stop-color: #a3cbb8;
+  stop-opacity: 0.6;
+}
+:root:not(.night) .g1 {
+  stop-color: #a3cbb8;
+}
+.ab {
+  grid-template-columns: 1fr 1.12fr !important;
+  gap: 44px !important;
+}
+.bl img {
+  width: 100%;
+  display: block;
+}
+:root:not(.night) .dk,
+.night .lt {
+  display: none !important;
+}
+.sf {
+  z-index: 2;
+}
+.night .sf {
+  filter: drop-shadow(0 -8px 16px #0008);
+}
+.ab .say {
+  font-size: clamp(38px, 4.35vw, 59px);
+}
+.fg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  clip-path: url(#hold);
+}
+.fg img,
+.fg canvas {
+  position: absolute;
+  left: 12%;
+  top: 0;
+  width: 75.4%;
+  height: auto;
+  aspect-ratio: 4/5;
+  -webkit-mask-image: linear-gradient(90deg, #0000, #000 5%, #000 95.5%, #0000);
+  mask-image: linear-gradient(90deg, #0000, #000 5%, #000 95.5%, #0000);
+}
+.fg canvas {
+  opacity: 0;
+}
+.live .fg canvas {
+  opacity: 1;
+}
+.live .fg img {
+  opacity: 0;
+}
+.cut video {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  opacity: 0;
+  pointer-events: none;
+}
+.bl {
+  position: absolute;
+  z-index: 3;
+  width: 14%;
+  left: 96.6%;
+  top: 37.8%;
+  margin: -7% 0 0 -7%;
+  opacity: 0;
+  filter: drop-shadow(0 8px 12px #0006);
+}
+.rest .bl {
+  opacity: 1;
+}
+.drsb,
+.drsf {
+  stroke-dasharray: 1.02;
+  stroke-dashoffset: 1.02;
+}
+.sw .drsb {
+  animation: swv 0.75s linear forwards;
+}
+.sw .drsf {
+  animation: swv 1.05s cubic-bezier(0.12, 0.7, 0.3, 1) 0.65s forwards;
+}
+.rest .drsb,
+.rest .drsf {
+  animation: none;
+  stroke-dashoffset: 0;
+}
+@keyframes swv {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.cut .rp {
+  right: 0;
+  top: auto;
+  bottom: 3%;
+  z-index: 4;
+  background: var(--soft);
+  color: var(--fg);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.cut .rp:hover {
+  background: #46e08f;
+  color: #04210f;
+}
+.cut.done .rp {
+  opacity: 1;
+  pointer-events: auto;
+}
+.rest .rp {
+  display: none;
+}
+@media (max-width: 760px) {
+  .ab {
+    grid-template-columns: 1fr !important;
+  }
+  .cut {
+    max-width: 460px;
+    justify-self: center;
+    width: 97%;
+  }
+}
